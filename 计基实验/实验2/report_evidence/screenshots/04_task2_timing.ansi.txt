@@ -1,0 +1,15 @@
+./task2_debug | tee task2_debug.txt | sed -n '4,5p;37,40p'
+[?2004l---------- (1) 正确性校验：汇编版 vs 任务1 的 C 版 ----------
+[一致] 汇编版算出的 12 个平均分与 C 版完全相同
+---------- (4) 函数运行时间 ----------
+汇编版 computeAverageScore：重复 200000 次，总耗时    19521 us，平均每次    97.61 ns
+C 版  computeAverageScore：重复 200000 次，总耗时    19774 us，平均每次    98.87 ns
+C 版  sortByAverage      ：重复 100000 次，总耗时     7897 us，平均每次    78.97 ns
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ ./task2_release | tee task2_release.txt | sed -n '4,5p;37,40p'
+[?2004l---------- (1) 正确性校验：汇编版 vs 任务1 的 C 版 ----------
+[一致] 汇编版算出的 12 个平均分与 C 版完全相同
+---------- (4) 函数运行时间 ----------
+汇编版 computeAverageScore：重复 200000 次，总耗时    17463 us，平均每次    87.31 ns
+C 版  computeAverageScore：重复 200000 次，总耗时     2066 us，平均每次    10.33 ns
+C 版  sortByAverage      ：重复 100000 次，总耗时     2562 us，平均每次    25.62 ns
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

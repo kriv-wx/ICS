@@ -1,0 +1,50 @@
+{
+  "method": "Actual interactive WSL bash PTY rendered by xterm; browser screenshot, no reconstructed output",
+  "figures": [
+    {
+      "name": "01_task1_pack_restore",
+      "commands": [
+        "./task1 | sed -n '1,28p'"
+      ],
+      "width": 996,
+      "height": 815,
+      "usedRows": 31,
+      "cols": 88,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\01_task1_pack_restore.png"
+    },
+    {
+      "name": "02_message_gdb",
+      "commands": [
+        "./task1 | sed -n '30,33p'",
+        "gdb -q -batch -ex \"set inferior-tty /dev/null\" -x debug_check.gdb ./task1"
+      ],
+      "width": 996,
+      "height": 738,
+      "usedRows": 28,
+      "cols": 88,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\02_message_gdb.png"
+    },
+    {
+      "name": "03_float_encoding",
+      "commands": [
+        "./task1 | sed -n '35,44p'"
+      ],
+      "width": 996,
+      "height": 356,
+      "usedRows": 13,
+      "cols": 88,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\03_float_encoding.png"
+    },
+    {
+      "name": "04_task2_tests",
+      "commands": [
+        "./task2"
+      ],
+      "width": 996,
+      "height": 509,
+      "usedRows": 19,
+      "cols": 88,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\04_task2_tests.png"
+    }
+  ]
+}

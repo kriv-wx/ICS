@@ -1,0 +1,18 @@
+gdb -q -batch -x p1.gdb ./bomb_U8 | tee p1_gdb.txt
+[?2004lBreakpoint 1 at 0x1a07
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+phase_1: student ID and selected index
+0x555555558498 <studentid>:	"U202514828"
+$1 = 8
+input and actual comparison target
+0x555555558510 <input_strings+80>:	"Interest is the best teacher"
+0x5555555581b0 <special+400>:	"Interest is the best teacher"
+comparison call and success branch
+=> 0x555555555a07 <phase_1+83>:	call   0x5555555556c5 <strings_not_equal>
+   0x555555555a0c <phase_1+88>:	test   %eax,%eax
+   0x555555555a0e <phase_1+90>:	je     0x555555555a15 <phase_1+97>
+   0x555555555a10 <phase_1+92>:	call   0x555555555993 <explode_bomb>
+[Inferior 1 (process 470) exited normally]
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

@@ -1,0 +1,25 @@
+gdb -q -batch -x p6.gdb ./bomb_U8 | tee p6_gdb.txt
+[?2004lBreakpoint 1 at 0x1e18
+Breakpoint 2 at 0x1f18
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+phase_6: input permutation
+0x7fffffffe060:	2	5	6	3
+0x7fffffffe070:	1	4
+original nodes: value and index
+0x555555558380 <node1>:	281	1
+0x555555558370 <node2>:	907	2
+0x555555558360 <node3>:	322	3
+0x555555558350 <node4>:	121	4
+0x555555558340 <node5>:	824	5
+0x555555558220 <node6>:	528	6
+relinked list: index, value, next pointer
+index=2 value=907 next=0x555555558340
+index=5 value=824 next=0x555555558220
+index=6 value=528 next=0x555555558360
+index=3 value=322 next=0x555555558380
+index=1 value=281 next=0x555555558350
+index=4 value=121 next=(nil)
+[Inferior 1 (process 545) exited normally]
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

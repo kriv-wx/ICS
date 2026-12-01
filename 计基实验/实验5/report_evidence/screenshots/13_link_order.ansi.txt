@@ -1,0 +1,23 @@
+nm -n main_sub | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\.0)$'
+[?2004l00000000000011c9 T fcount
+0000000000001211 t fsub
+00000000000012c0 T main
+00000000000013ca T fadd
+0000000000001422 T check_gcc_condition
+0000000000004010 D init_gv1
+0000000000004050 D extern_int
+0000000000004070 B uninit_gv2
+00000000000040b0 b count.0
+00000000000040b4 b count.0
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ nm -n sub_main | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\.0)$'
+[?2004l00000000000011c9 T fadd
+0000000000001221 T check_gcc_condition
+0000000000001302 T fcount
+000000000000134a t fsub
+00000000000013f9 T main
+0000000000004010 D extern_int
+0000000000004018 D init_gv1
+0000000000004064 b count.0
+0000000000004070 B uninit_gv2
+00000000000040b0 b count.0
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

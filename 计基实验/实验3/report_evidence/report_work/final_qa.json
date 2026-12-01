@@ -1,0 +1,39 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+  "output_sha256": "4d5791373df1a0020be462464686e8edd88d3ea59970f423eee80b0ab548a669",
+  "pages": 10,
+  "visually_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "screenshots": 7,
+  "embedded_images_identical_to_capture": true,
+  "original_lab_files_unchanged": 9,
+  "preserve_only_package_parts_unchanged": true,
+  "cover_changes_limited_to_declared_slots": true,
+  "all_body_headers_pixel_identical_to_template": true,
+  "six_phases_passed": true,
+  "exit_code": 0,
+  "inherited_a11y_findings": [
+    {
+      "part": "word/document.xml",
+      "id": "2",
+      "description": "University cover image has no alt text in retained reference"
+    },
+    {
+      "part": "word/header1.xml",
+      "id": "1",
+      "description": "Reference header line has no alt text; preserved original part"
+    }
+  ],
+  "new_screenshot_alt_texts_complete": true,
+  "style_lint_notes": "Direct formatting and non-Heading styles are inherited visual patterns; added headings have outline levels."
+}

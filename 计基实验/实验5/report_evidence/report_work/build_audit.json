@@ -1,0 +1,212 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\实验5_ELF文件与程序链接_实验报告书.docx",
+  "template_sha256": "7771746dde41827cafc62e88c2317975bf36421799a6cb540ed1892d5a99e161",
+  "figures": [
+    {
+      "number": 1,
+      "caption": "程序实际输出、退出码0与四种构建结果一致",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\01_run.png",
+      "pixels": [
+        2260,
+        996
+      ],
+      "sha256": "cdf8ad3381ad74a96aacfd6ae37704daf5e93e2e08701ea9e68846d137f0dffa"
+    },
+    {
+      "number": 2,
+      "caption": "全局整数、已初始化字符串和未初始化字符串的汇编表示",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\02_globals_assembly.png",
+      "pixels": [
+        2260,
+        1914
+      ],
+      "sha256": "9b30232a2faf7ba9599419b17a6838a0d913eba1681b1e2837d548544cd8ef33"
+    },
+    {
+      "number": 3,
+      "caption": "8条NOP、自动局部变量的栈访问与全局变量的RIP相对访问",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\03_nops_locals.png",
+      "pixels": [
+        2260,
+        2066
+      ],
+      "sha256": "8afcccfa586e04ce69f534ceecc7b08a143a15c5fd7aa8f65d003fd79feee377"
+    },
+    {
+      "number": 4,
+      "caption": "main中三种函数调用的实测机器码与重定位",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\04_function_calls.png",
+      "pixels": [
+        2260,
+        1556
+      ],
+      "sha256": "7cd65f111bce77ace2b2f87e65c32f2e58c640c5543f0c0a625befabdc8b2c91"
+    },
+    {
+      "number": 5,
+      "caption": "main.o的ELF文件头及节头表入口",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\19_elf_header.png",
+      "pixels": [
+        2260,
+        1302
+      ],
+      "sha256": "4905d7df0fb5464af1a4f5a4d16e0b9eb19353a9fa593471e5bd0fd2ca7e2a5c"
+    },
+    {
+      "number": 6,
+      "caption": "main.o全部27个节头及属性",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\05_sections.png",
+      "pixels": [
+        2260,
+        2118
+      ],
+      "sha256": "38d84f86b1fe480a3d6730dc2eaef51a3e24da0da1620d66e876220bbe6b8668"
+    },
+    {
+      "number": 7,
+      "caption": ".data十六进制内容、数据对象符号与.bss无文件数据",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\06_data_bss.png",
+      "pixels": [
+        2260,
+        1352
+      ],
+      "sha256": "64992ae247d5b10e70c936ac0f885f941d508561ddc8a206c5828cc65e87e509"
+    },
+    {
+      "number": 8,
+      "caption": "两种指针数据节及R_X86_64_64重定位条目",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\07_pointer_relocations.png",
+      "pixels": [
+        2260,
+        1352
+      ],
+      "sha256": "eae40be2842ae412582256466b149d4a383679923050c9ef2479ac8c3c052e02"
+    },
+    {
+      "number": 9,
+      "caption": ".strtab中的文件名、全局名称、静态局部名称和外部引用",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\08_string_table.png",
+      "pixels": [
+        2260,
+        1506
+      ],
+      "sha256": "94926c32d20dacf899762d5b81895681680b11d2c85c6e23535cf856894bdce5"
+    },
+    {
+      "number": 10,
+      "caption": ".text机器码节选与两种直接调用的反汇编",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\09_text_bytes.png",
+      "pixels": [
+        2260,
+        1862
+      ],
+      "sha256": "9ac21f866094fe761320d0dfb2018ad3800365416a570cbf76609567a560621b"
+    },
+    {
+      "number": 11,
+      "caption": ".rela.text的全部29条重定位记录",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\10_text_relocations.png",
+      "pixels": [
+        2260,
+        1964
+      ],
+      "sha256": "3f77b7e88a7a574d22e02e128a09cb0e898e52f148e35ef3b8939cd8d7123d26"
+    },
+    {
+      "number": 12,
+      "caption": "main.o的完整31项符号表",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\11_symbols.png",
+      "pixels": [
+        2260,
+        2016
+      ],
+      "sha256": "ef31f51f9e38e69c30828788996fe15343e839585970d3fb420b3ff861b79279"
+    },
+    {
+      "number": 13,
+      "caption": "只读格式串与printf调用前的地址装入过程",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\12_rodata_printf.png",
+      "pixels": [
+        2260,
+        1556
+      ],
+      "sha256": "0151c0a02138f0affc00283f1df44176979d1fbc69cb63dcfaf9f74db095f293"
+    },
+    {
+      "number": 14,
+      "caption": "按地址排序的两种链接顺序及主要符号位置",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\13_link_order.png",
+      "pixels": [
+        2260,
+        1454
+      ],
+      "sha256": "f946e3219c4329501ae001e2ebe9e192a6d5b4df9bb1c2b020e53c80ee332dac"
+    },
+    {
+      "number": 15,
+      "caption": "main_sub的可执行符号表节选及已解决的跨文件定义",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\20_exec_symbols.png",
+      "pixels": [
+        2260,
+        1556
+      ],
+      "sha256": "cea5b521f2b7437d0441e96c9746f56af812b1ddc2779736b7ab48897dfe6a26"
+    },
+    {
+      "number": 16,
+      "caption": "同一段main机器码在main.o与main_sub中的对照",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\14_before_after_link.png",
+      "pixels": [
+        2260,
+        2220
+      ],
+      "sha256": "e81e05a1c17694a78d5ac093d6b0938b7827c713288916615cc7e4d9485110c6"
+    },
+    {
+      "number": 17,
+      "caption": "文件大小、ELF类型、解释器与动态依赖的实测比较",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\15_static_dynamic.png",
+      "pixels": [
+        2260,
+        1506
+      ],
+      "sha256": "6d154b8b1cae533ef107c93d912a9293762d175463d50f76b4521dea6883528a"
+    },
+    {
+      "number": 18,
+      "caption": "printf的JUMP_SLOT、动态依赖、PLT入口和实际装载库",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\16_printf_dynamic.png",
+      "pixels": [
+        2260,
+        1098
+      ],
+      "sha256": "b8aac7b30fa36fb66325414a9b9f214c29750df6536dd2bf8b7dfd1fb58d7e68"
+    },
+    {
+      "number": 19,
+      "caption": "进入main时printf的GOT槽已经指向libc",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\17_printf_now.png",
+      "pixels": [
+        2260,
+        1506
+      ],
+      "sha256": "369c0e2bd6e167dd7f3b2649939e2a64906cc86174b29e1c6d02bab97d90cc17"
+    },
+    {
+      "number": 20,
+      "caption": "显式启用延迟绑定后首次printf前后的GOT变化",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\18_printf_lazy.png",
+      "pixels": [
+        2260,
+        1506
+      ],
+      "sha256": "9c8993c3493d11750194cd02f32582744db920db4dede28af2b3254c7e59fea1"
+    }
+  ],
+  "unchanged_template_parts": 11,
+  "original_files_unchanged": true,
+  "requirements_text_preserved": true,
+  "sectPr_identical": true,
+  "four_outputs_identical": true,
+  "output_sha256": "dca263774a9d39085e86faef3b465c2c92da3f893243a2f5777d60a47a9e3d36"
+}

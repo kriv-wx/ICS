@@ -1,0 +1,284 @@
+{
+  "title": "实验三 机器级语言理解与二进制炸弹拆除",
+  "subtitle": "黄韦翔　U202514828　2026年11月14日",
+  "sections": [
+    {
+      "heading": "一 实验目的与完成情况",
+      "paragraphs": [
+        "本实验通过分析教师提供的 phases.o 及其链接后的机器码，恢复字符串比较、循环、条件分支、递归、数组映射和链表重排的输入约束，并用 GDB 跟踪验证。任务书只要求完成前3关；本报告完成这3关，并补充第4至第6关的选做分析。",
+        "本次使用学号 U202514828，按操作说明以 -D U8 编译。六关答案均已在未修改阶段目标文件和判断逻辑的程序上实际运行通过，最终输出 Congratulations! You have passed all the tests!，程序退出码为0。全部原始源码、phases.o 和原有 bomb 保留。"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "阶段",
+            "本次实际通过的输入",
+            "性质"
+          ],
+          "rows": [
+            [
+              "1",
+              "Interest is the best teacher",
+              "必做"
+            ],
+            [
+              "2",
+              "8 2 10 12 22 34",
+              "必做"
+            ],
+            [
+              "3",
+              "8 100",
+              "必做"
+            ],
+            [
+              "4",
+              "14 7",
+              "选做"
+            ],
+            [
+              "5",
+              "mfcdhg",
+              "选做"
+            ],
+            [
+              "6",
+              "2 5 6 3 1 4",
+              "选做"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "二 实验环境与文件说明",
+      "paragraphs": [
+        "实验环境为本机 WSL2 中的 Ubuntu 26.04.1 LTS，x86-64，GCC 15.2.0，GNU GDB 17.1。提供的 phases.o 为 ELF64 x86-64 目标文件；链接后的 bomb_U8 为带调试信息的64位小端 PIE 可执行文件。反汇编使用任务书要求的 AT&T 语法。",
+        "bomb.c 负责读入学号并依次调用各关；support.c 提供 read_line、read_six_numbers、strings_not_equal、explode_bomb 等辅助函数；support.h 给出函数声明和链表结点结构。phases.o 含各关实现，但没有 phases.c 源码。原文件夹中的 bomb.asm 和 phases.asm 可用于初步阅读，实际调用地址和数据地址以本次链接后的反汇编及 GDB 观察为准。",
+        "本次在 report_evidence 中生成 bomb_U8、完整反汇编、符号表、目标文件重定位信息、GDB脚本、输入文件和原始输出日志。新生成的 bomb_U8 与文件夹原有 bomb 的 SHA-256 相同，表明给定可执行文件与本次按 U8 编译的结果一致。日志是实际命令输出，报告中的摘录不冒充桌面终端截图。"
+      ],
+      "code": "cd 实验3二进制炸弹破解_202610\ngcc -g -o ../report_evidence/bomb_U8 -D U8 bomb.c support.c phases.o\nobjdump -d ../report_evidence/bomb_U8\nreadelf -rW phases.o\nnm -n ../report_evidence/bomb_U8"
+    },
+    {
+      "heading": "三 逆向分析方法",
+      "paragraphs": [
+        "先读 main 确认输入顺序和辅助函数，再对每个 phase 执行 disassemble，沿成功与失败分支定位约束；遇到数据引用时用 x/s、x/6dw 等命令读取内存；最后用推导出的完整输入文件运行验证。没有跳过 explode_bomb、修改返回值或补丁修改条件分支。",
+        "AT&T 语法的操作数顺序为源操作数在前、目的操作数在后。cmp 源,目的 按“目的减源”的结果设置标志；je/jne 判断相等，jns 检查符号位，jle/jge 进行有符号比较，ja 进行无符号比较。(%基址,%索引,比例) 表示基址加索引乘比例的内存地址。",
+        "System V AMD64 调用约定中，前几个整型或指针参数依次通过 rdi、rsi、rdx、rcx 等寄存器传入，整数返回值在 eax。这里 rbp 的负偏移对应栈上局部变量。函数中的 fs:0x28 访问及 __stack_chk_fail 是栈保护检查，不是答案生成条件。",
+        "phases.asm 是尚未链接的目标文件反汇编，多处 RIP 相对位移和 call 位移显示为0，不能直接把这些占位值当作最终地址。readelf 的重定位条目能辨认 studentid、special、辅助函数等符号；本次报告列出的0x19b4等地址为链接虚拟地址，实际 PIE 运行地址还要加装载基址。GDB 中应优先使用函数名及函数内偏移设置断点。"
+      ]
+    },
+    {
+      "heading": "四 第一关 字符串比较",
+      "paragraphs": [
+        "phase_1 的入口为链接虚拟地址0x19b4。0x19c4 的 movzbl 从 studentid+9 取出学号末位字符，sub $0x30 将 ASCII 数字转换为整数。本学号末位为'8'，转换后索引为8。",
+        "后续 shl、add 和 lea 并未访问内存，而是在计算索引乘50：先得到4i，再加i为5i；由lea得到20i，与5i相加为25i；最后翻倍为50i。这说明 special 中每条字符串占50字节。目标串地址为 special 加400字节；本次链接地址 special=0x4020，故目标位置为0x41b0。",
+        "在 strings_not_equal 调用处，rdi 指向用户输入，rsi 指向 special 的第8项。该辅助函数先比较长度，再逐字节比较，完全一致返回0。其后 test %eax,%eax 与 je 使返回0的路径通过，否则调用 explode_bomb。大小写、空格及文字必须一致。",
+        "GDB 断在 *phase_1+0x53，使用 x/s $rdi 和 x/s $rsi，读到的两个字符串均为 Interest is the best teacher，因此第一关输入即为该句，不加引号和句号。"
+      ],
+      "code": "/* 根据汇编还原的等价逻辑，非教师 phases.c 源码 */\nint i = studentid[9] - '0';\nif (strings_not_equal(input, (char *)special + 50 * i))\n    explode_bomb();"
+    },
+    {
+      "heading": "五 第二关 六个整数与循环",
+      "paragraphs": [
+        "phase_2 先将 rbp-0x20 作为连续6个 int 的首地址交给 read_six_numbers。辅助函数实际使用6个 %d 解析输入，返回值不足6即失败。int 为4字节，因此第 i 个数使用 -0x20(%rbp,%rax,4) 等寻址形式读取。",
+        "第一项先经 test 和 jns 检查不为负，随后要求等于 studentid[9]-'0'，即8。第二项要求等于 studentid[8]-'0'，即2。这里的初始值依赖本人学号，不能直接套用其他二进制炸弹常见的0、1或1、2。",
+        "循环计数变量位于 rbp-0x24，初值为2，执行至5。循环分别读取当前项、前一项和前两项，add 得到前两项之和，cmp 与当前项比较，不同即失败。因此后4项依次为8+2=10、2+10=12、10+12=22、12+22=34。",
+        "GDB 断在 *phase_2+0x32，即 read_six_numbers 返回之后，执行 x/6dw $rbp-0x20，实际观察到8、2、10、12、22、34；完整运行随后输出 Phase 2 passed!。"
+      ],
+      "code": "int a[6];\nread_six_numbers(input, a);\nif (a[0] < 0 || a[0] != studentid[9]-'0') explode_bomb();\nif (a[1] != studentid[8]-'0') explode_bomb();\nfor (int i = 2; i <= 5; ++i)\n    if (a[i] != a[i-1] + a[i-2]) explode_bomb();"
+    },
+    {
+      "heading": "六 第三关 条件分支与跳转表",
+      "paragraphs": [
+        "任务书的文字描述提到一个整数，但本版本 phase_3 的实际格式串是 %d %d，并检查 sscanf 返回值大于1，因此必须提供两个整数。两个变量分别存放在 rbp-0x18 和 rbp-0x14。",
+        "第一个整数要求等于 studentid[7]-'0'。学号 U202514828 的第7号字符为'8'，故第一项为8。随后 cmp $0x9,%eax 与 ja 检查它的无符号范围为0至9；负数转换为无符号值后同样会落入失败分支。",
+        "本关通过跳转表实现 switch：以索引乘4取得表项，mov 读取32位偏移，cltq 将其符号扩展为64位，再加到表基址，最终 notrack jmp *%rax 跳到对应case。表项是相对偏移，不是8字节绝对函数指针。本次表基址0x23c8，索引8处表项为-2051，故目的地址0x1bc5。",
+        "0x1bc5 处的指令为 movl $0x64,-0x10(%rbp)，把十进制100写入待比较变量。之后读取第二个输入并比较，相等才通过。因此本人的第三关输入为8 100。GDB 在 *phase_3+0x9c 处观察即将跳转的 rax，x/i $rax 显示上述写入0x64的指令。"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "第一个整数的case值",
+            "对应第二个整数"
+          ],
+          "rows": [
+            [
+              "0",
+              "2026"
+            ],
+            [
+              "1",
+              "10"
+            ],
+            [
+              "2",
+              "9"
+            ],
+            [
+              "3",
+              "654"
+            ],
+            [
+              "4",
+              "284"
+            ],
+            [
+              "5",
+              "123"
+            ],
+            [
+              "6",
+              "456"
+            ],
+            [
+              "7",
+              "789"
+            ],
+            [
+              "8",
+              "100"
+            ],
+            [
+              "9",
+              "99"
+            ]
+          ]
+        }
+      ],
+      "code": "int x, y;\nif (sscanf(input, \"%d %d\", &x, &y) < 2) explode_bomb();\nif (x != studentid[7]-'0' || (unsigned)x > 9) explode_bomb();\n/* switch(x) 选出表中常数 v */\nif (y != v) explode_bomb();"
+    },
+    {
+      "heading": "七 第四关 递归路径编码 选做",
+      "paragraphs": [
+        "phase_4 实际只用 %d %d 读取两个整数。虽然 main 的提示写着2 intergers and a string，本版本函数没有要求额外字符串。它检查第一个数在0至14之间，再调用 func4(x,0,14)，要求返回值及第二个输入都为7。",
+        "func4 采用二分查找。中间数为low+(high-low)/2；小于中间数时递归左半区，返回值乘2；大于中间数时递归右半区，返回值乘2再加1；等于中间数时返回0。移位计算前对符号进行补偿，是编译器实现带符号整数除2的方式，本关合法区间中的差非负。",
+        "取x=14时，比较路径为7、11、13、14，连续走3次右分支。命中14返回0；递归逐层返回时依次得到1、3、7，因此输入14 7。GDB 在 *phase_4+0x77，即 func4 返回之后读取 eax，实测为7，完整运行输出 Phase 4 passed!。路径编码在递归回退时形成，不能只把从根到叶的数字直接按书写顺序解释。"
+      ],
+      "code": "int func4(int x, int low, int high) {\n    int mid = low + (high-low)/2;\n    if (x < mid) return 2*func4(x, low, mid-1);\n    if (x > mid) return 2*func4(x, mid+1, high)+1;\n    return 0;\n}"
+    },
+    {
+      "heading": "八 第五关 数组映射 选做",
+      "paragraphs": [
+        "phase_5 先调用 string_length，要求输入恰好6个字符。每个输入字符经 and $0xf 仅保留低4位，作为0至15的下标，查16字节数组 maduiersnfotvbyl，并把结果写入栈上的7字节缓冲区，最后补字符串结束符。",
+        "目标串通过 x/s 观察为 bruins。按数组索引查找，b、r、u、i、n、s 对应下标13、6、3、4、8、7。选取ASCII字符 m、f、c、d、h、g，其低4位恰好是上述6个数，所以 mfcdhg 是一组合法答案。",
+        "本关输入并不唯一，任何6个字符只要低4位依次满足13、6、3、4、8、7即可。GDB 断在 *phase_5+0x92，实际读到 rbp-0xf 中的变换后字符串为 bruins，eax=0，表明与目标串完全相等。完整运行输出 Phase 5 passed!。"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "目标字符",
+            "数组下标",
+            "本次输入字符",
+            "ASCII十六进制"
+          ],
+          "rows": [
+            [
+              "b",
+              "13",
+              "m",
+              "0x6d"
+            ],
+            [
+              "r",
+              "6",
+              "f",
+              "0x66"
+            ],
+            [
+              "u",
+              "3",
+              "c",
+              "0x63"
+            ],
+            [
+              "i",
+              "4",
+              "d",
+              "0x64"
+            ],
+            [
+              "n",
+              "8",
+              "h",
+              "0x68"
+            ],
+            [
+              "s",
+              "7",
+              "g",
+              "0x67"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "九 第六关 链表访问与重排 选做",
+      "paragraphs": [
+        "phase_6 首先读6个整数，逐个检查范围为1至6，并用嵌套循环检查两两不同。因此输入必须是1至6的一个排列。随后从 node1 出发，按每个输入序号向后走若干次next，将找到的结点指针保存到栈上的指针数组，再按输入顺序重接各结点next，末结点next置空。",
+        "support.h 中 listNode 结构包含 int value、int index 和指针 next。在本实验64位环境中，两个int各4字节，next位于偏移8，结点共16字节。反汇编中的 mov 0x8(%rax),%rax 是读取后继指针；mov (%rax),%edx 是读取结点值。结点选择依据从链首数到的序号，不依赖结点在内存中的地址大小。",
+        "最后循环比较相邻结点值：cmp %eax,%edx 后的 jge 要求当前值大于等于后继值，即按有符号整数非递增排列。本次6个值互不相等，所以结果为严格降序。这里没有常见其他版本中的7减输入变换，应直接使用实际序号。",
+        "GDB 读取到结点1至6的值分别为281、907、322、121、824、528。降序排列为907、824、528、322、281、121，故输入2 5 6 3 1 4。完整执行输出 Phase 6 passed!，并正常退出。"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "结点序号",
+            "value",
+            "降序位置"
+          ],
+          "rows": [
+            [
+              "1",
+              "281",
+              "5"
+            ],
+            [
+              "2",
+              "907",
+              "1"
+            ],
+            [
+              "3",
+              "322",
+              "4"
+            ],
+            [
+              "4",
+              "121",
+              "6"
+            ],
+            [
+              "5",
+              "824",
+              "2"
+            ],
+            [
+              "6",
+              "528",
+              "3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "十 完整输入与实际运行结果",
+      "paragraphs": [
+        "answers_all.txt 第一行为学号，随后每关各占一行，文件以换行符结束。执行 ./bomb_U8 answers_all.txt 后，六关依次通过，终端输出如下节选；完整原始输出见 report_evidence/02_run_all.txt，调试中间结果见03_gdb_verify.txt。",
+        "main 在第三关后虽然提示实验已完成，却继续读取第四关至第六关，代码没有在该提示后return。若仅准备必做3关的输入并以标准输入结束，会得到提前EOF提示；这与前三关输入错误不同。本次完整输入文件包含后续选做关卡，从而使程序正常执行至return 0。"
+      ],
+      "code": "$ ./bomb_U8 answers_all.txt\nInput your Student ID :\nwelcome  U202514828\nPhase 1 passed!\nPhase 2 passed!\nPhase 3 passed!\nCongratulations! You've finished the experiment. No need to crack the later levels.\nPhase 4 passed!\nPhase 5 passed!\nPhase 6 passed!\nCongratulations! You have passed all the tests!\nexit_code=0"
+    },
+    {
+      "heading": "十一 复现与证据索引",
+      "paragraphs": [
+        "在实验3的 report_evidence 中执行 gdb -q -batch -x verify.gdb，可重新观察各关键判断前后的真实状态。inspect.gdb 读取目标字符串、跳转表和链表数据；verify.gdb 只设置断点、读内存与寄存器并继续执行，不改变程序计算结果。",
+        "证据目录中的00_environment.txt记录架构、编译器和调试器版本及文件校验值；01_inspect.txt记录静态数据的实际装载内容；02_run_all.txt记录六关运行输出和退出码；03_gdb_verify.txt记录关键断点处的输入、计算结果及正常退出。bomb_U8.asm、bomb_U8_symbols.txt、phases_relocations.txt分别保存完整反汇编、符号表和目标文件重定位表。",
+        "本次提供的目标文件还有 fun7 和树形数据，但 bomb.c 没有调用 secret_phase，support.c 也没有实现隐藏关触发逻辑。因此不能根据 SECRET_PHRASE 宏或未使用的 fun7 就声称已解锁隐藏关。本报告完成范围为任务书的3个必做阶段及3个选做阶段。"
+      ]
+    }
+  ],
+  "reflection": "通过本实验，我把C中的数组下标、循环、switch、递归和链表操作与相应机器指令联系起来。第一关的连续lea、移位和加法实际是在计算字符串表的行宽；第二关的比例因子4对应int数组；第三关的有符号相对跳转表需要先扩展再与基址相加。调试中以本次二进制中的格式串、比较条件及寄存器值为依据，才能识别任务提示与实现之间的差异。完整运行和关键断点观察相互印证，比只记住一组答案更能说明输入为何满足程序要求。"
+}

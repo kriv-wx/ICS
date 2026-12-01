@@ -1,0 +1,39 @@
+objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o
+[?2004l
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000000001a4 <main+0xad>:
+ 1a4:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 1aa <main+0xb3>
+			1a6: R_X86_64_PC32	init_gv1-0x4
+ 1aa:	8b 55 f4             	mov    -0xc(%rbp),%edx
+ 1ad:	89 d6                	mov    %edx,%esi
+ 1af:	89 c7                	mov    %eax,%edi
+ 1b1:	e8 00 00 00 00       	call   1b6 <main+0xbf>
+			1b2: R_X86_64_PLT32	fadd-0x4
+ 1b6:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 1b9:	be 1e 00 00 00       	mov    $0x1e,%esi
+ 1be:	bf 32 00 00 00       	mov    $0x32,%edi
+ 1c3:	e8 80 fe ff ff       	call   48 <fsub>
+ 1c8:	89 45 fc             	mov    %eax,-0x4(%rbp)
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ objdump -d --start-address=0x136d --stop-address=0x1394 main_sub
+[?2004l
+main_sub:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+000000000000136d <main+0xad>:
+    136d:	8b 05 9d 2c 00 00    	mov    0x2c9d(%rip),%eax        # 4010 <init_gv1>
+    1373:	8b 55 f4             	mov    -0xc(%rbp),%edx
+    1376:	89 d6                	mov    %edx,%esi
+    1378:	89 c7                	mov    %eax,%edi
+    137a:	e8 4b 00 00 00       	call   13ca <fadd>
+    137f:	89 45 fc             	mov    %eax,-0x4(%rbp)
+    1382:	be 1e 00 00 00       	mov    $0x1e,%esi
+    1387:	bf 32 00 00 00       	mov    $0x32,%edi
+    138c:	e8 80 fe ff ff       	call   1211 <fsub>
+    1391:	89 45 fc             	mov    %eax,-0x4(%rbp)
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

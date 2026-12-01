@@ -1,0 +1,84 @@
+{
+  "method": "Actual interactive WSL bash PTY rendered by xterm; browser screenshot, no reconstructed output",
+  "figures": [
+    {
+      "name": "01_phase1_strings",
+      "commands": [
+        "gdb -q -batch -x p1.gdb ./bomb_U8 | tee p1_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 509,
+      "usedRows": 19,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\01_phase1_strings.png"
+    },
+    {
+      "name": "02_phase2_loop",
+      "commands": [
+        "gdb -q -batch -x p2.gdb ./bomb_U8 | tee p2_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 509,
+      "usedRows": 19,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\02_phase2_loop.png"
+    },
+    {
+      "name": "03_phase3_switch",
+      "commands": [
+        "gdb -q -batch -x p3.gdb ./bomb_U8 | tee p3_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 534,
+      "usedRows": 20,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\03_phase3_switch.png"
+    },
+    {
+      "name": "04_phase4_recursion",
+      "commands": [
+        "gdb -q -batch -x p4.gdb ./bomb_U8 | tee p4_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 432,
+      "usedRows": 16,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\04_phase4_recursion.png"
+    },
+    {
+      "name": "05_phase5_array",
+      "commands": [
+        "gdb -q -batch -x p5.gdb ./bomb_U8 | tee p5_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 458,
+      "usedRows": 17,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\05_phase5_array.png"
+    },
+    {
+      "name": "06_phase6_list",
+      "commands": [
+        "gdb -q -batch -x p6.gdb ./bomb_U8 | tee p6_gdb.txt"
+      ],
+      "width": 1128,
+      "height": 687,
+      "usedRows": 26,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\06_phase6_list.png"
+    },
+    {
+      "name": "07_all_passed",
+      "commands": [
+        "cat answers_all.txt",
+        "./bomb_U8 answers_all.txt",
+        "printf 'exit_code=%d\\n' $?"
+      ],
+      "width": 1128,
+      "height": 815,
+      "usedRows": 31,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\07_all_passed.png"
+    }
+  ]
+}

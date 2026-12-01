@@ -1,0 +1,95 @@
+{
+  "method": "Actual interactive WSL bash PTY rendered by xterm; browser screenshot, no reconstructed output",
+  "figures": [
+    {
+      "name": "01_task1_before",
+      "commands": [
+        "./task1_release | sed -n '1,18p'"
+      ],
+      "width": 1128,
+      "height": 560,
+      "usedRows": 21,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\01_task1_before.png"
+    },
+    {
+      "name": "02_task1_after",
+      "commands": [
+        "./task1_release | sed -n '20,33p'"
+      ],
+      "width": 1128,
+      "height": 458,
+      "usedRows": 17,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\02_task1_after.png"
+    },
+    {
+      "name": "03_task1_timing",
+      "commands": [
+        "./task1_debug | tee task1_debug.txt | sed -n '35,38p'",
+        "./task1_release | tee task1_release.txt | sed -n '35,38p'"
+      ],
+      "width": 1128,
+      "height": 330,
+      "usedRows": 12,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\03_task1_timing.png"
+    },
+    {
+      "name": "04_task2_timing",
+      "commands": [
+        "./task2_debug | tee task2_debug.txt | sed -n '4,5p;37,40p'",
+        "./task2_release | tee task2_release.txt | sed -n '4,5p;37,40p'"
+      ],
+      "width": 1128,
+      "height": 432,
+      "usedRows": 16,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\04_task2_timing.png"
+    },
+    {
+      "name": "05_task3_optimizations",
+      "commands": [
+        "./task3_release | tee task3_release.txt | sed -n '1,2p;15,28p'"
+      ],
+      "width": 1128,
+      "height": 509,
+      "usedRows": 19,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\05_task3_optimizations.png"
+    },
+    {
+      "name": "06_task4_algorithms",
+      "commands": [
+        "./task4_release | tee task4_release.txt | sed -n '1,3p;36,51p'"
+      ],
+      "width": 1128,
+      "height": 585,
+      "usedRows": 22,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\06_task4_algorithms.png"
+    },
+    {
+      "name": "07_average_validation",
+      "commands": [
+        "./check_average | tee correctness_average.txt"
+      ],
+      "width": 1128,
+      "height": 254,
+      "usedRows": 9,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\07_average_validation.png"
+    },
+    {
+      "name": "08_sort_validation",
+      "commands": [
+        "./check_sort | tee correctness_sort.txt"
+      ],
+      "width": 1128,
+      "height": 560,
+      "usedRows": 21,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\08_sort_validation.png"
+    }
+  ]
+}

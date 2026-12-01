@@ -1,0 +1,37 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\实验1_数据表示和等效运算_实验报告书.docx",
+  "preserved_parts": [
+    "[Content_Types].xml",
+    "_rels/",
+    "_rels/.rels",
+    "customXml/",
+    "customXml/_rels/",
+    "customXml/_rels/item1.xml.rels",
+    "customXml/item1.xml",
+    "customXml/itemProps1.xml",
+    "docProps/",
+    "docProps/app.xml",
+    "docProps/core.xml",
+    "docProps/custom.xml",
+    "word/",
+    "word/_rels/",
+    "word/_rels/document.xml.rels",
+    "word/fontTable.xml",
+    "word/footer1.xml",
+    "word/header1.xml",
+    "word/media/",
+    "word/media/image1.jpeg",
+    "word/numbering.xml",
+    "word/settings.xml",
+    "word/styles.xml",
+    "word/theme/",
+    "word/theme/theme1.xml"
+  ],
+  "source_sha256": {
+    "任务1\\definition.h": "9e1102ce04e558ccdd0ad8d1246494b8e16780cc3baf8612ab098ffb62e9e419",
+    "任务1\\pack.c": "c8b7a8907a5fa1a88ba6f7545e38cc3f1fb13d3f0f7bfec0d2a0e2460cf2ab2f",
+    "任务1\\restore.c": "e4903fec2619005710a692fe20d920636e5ae98da02834ac22120a7cf33ed8a1",
+    "任务1\\main.c": "ed93f159c5c06985df9eaf98dcd79faa04c3c4c08ea55667d72365b96aec9c00",
+    "任务2\\main.c": "afbfc78fb097cf9edc5e1989257876313904c6e7c0ecd6e7a9fa6c8315742962"
+  }
+}

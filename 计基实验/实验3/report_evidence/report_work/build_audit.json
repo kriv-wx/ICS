@@ -1,0 +1,91 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+  "template_sha256": "972f11fed7fbda58267d48452b00872066d03c1ae2b298c0e21e748fdba202f6",
+  "figures": [
+    {
+      "number": 1,
+      "caption": "第一关：学号索引、实际比较目标与成功分支",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\01_phase1_strings.png",
+      "pixels": [
+        2260,
+        1098
+      ],
+      "sha256": "8ec0addc2ad467bc48ea98db58d2d41afd25b311cc3b6c14b57bee49f9fad28e"
+    },
+    {
+      "number": 2,
+      "caption": "第二关：六个输入整数及四次循环的实际比较值",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\02_phase2_loop.png",
+      "pixels": [
+        2260,
+        1098
+      ],
+      "sha256": "e01bef2c42f7743d82650434bf2c9e4bb0de8f474f7b4cac67cc958a317a2f03"
+    },
+    {
+      "number": 3,
+      "caption": "第三关：格式串、相对跳转表与case 8的目标指令",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\03_phase3_switch.png",
+      "pixels": [
+        2260,
+        1148
+      ],
+      "sha256": "7253d278257265c3e1cdd10c4083f374b03d88c15f6855faa996dbbf92408ca3"
+    },
+    {
+      "number": 4,
+      "caption": "第四关：四层递归的实际区间及返回值7",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\04_phase4_recursion.png",
+      "pixels": [
+        2260,
+        944
+      ],
+      "sha256": "3541c219e9fdc6fd4d396461f12d34abc4c005189db3f3e8bbcc24b0eb2a86dc"
+    },
+    {
+      "number": 5,
+      "caption": "第五关：16字节映射数组、变换结果bruins及比较返回值0",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\05_phase5_array.png",
+      "pixels": [
+        2260,
+        996
+      ],
+      "sha256": "0d6c2ecb2bd7b1de4171165846bad45ae3d43c335deeb28dc9e39f42e655d316"
+    },
+    {
+      "number": 6,
+      "caption": "第六关：原结点值与实际重排后的链表，末指针为NULL",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\06_phase6_list.png",
+      "pixels": [
+        2260,
+        1454
+      ],
+      "sha256": "767ee94c438557ddc944a8afd26b6194089d212ec223b5e5216276dd5d83e0eb"
+    },
+    {
+      "number": 7,
+      "caption": "完整输入文件、六关全部通过与程序正常退出",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\07_all_passed.png",
+      "pixels": [
+        2260,
+        1710
+      ],
+      "sha256": "e5eb12791b7f00600f149eebe08794c108cd1f6a7458f48e2a77ef7c7b9911bb"
+    }
+  ],
+  "source_hashes": {
+    "实验3二进制炸弹破解_202610\\2026年_计算机系统基础_实验任务书_3_机器级语言理解(二进制炸弹拆除).docx": "9a2ec24800ded44a22938c4b6ff7ae09d0395b6289326ec2575deaa2b9849ba8",
+    "实验3二进制炸弹破解_202610\\bomb": "c31f018f0b89eebefca1a703ed0518876bb101909faf2ceac20d04e47677cd29",
+    "实验3二进制炸弹破解_202610\\bomb.asm": "3a5ea9cc33915b9d9a6ca3c9e0e4797d316d6fb8944002c8b38b1ab3d97ccdb4",
+    "实验3二进制炸弹破解_202610\\bomb.c": "fa02ebe27c496a33b83c872f4ccbbc8ea6999f1d3a5d2151a4de2c430ca6889b",
+    "实验3二进制炸弹破解_202610\\phases.asm": "b7f62d87130922ec26066062e98520f48004726015f4fc056911868900f8a9de",
+    "实验3二进制炸弹破解_202610\\phases.o": "2858e7af43aefd57c1311bc3c72d5c065a6cf4573b8e5e3e24401f1ca7cbcd60",
+    "实验3二进制炸弹破解_202610\\support.c": "6448bf63d50a05ba4525aebbea24bead6825d7e7a0ec14e691b69e006a533525",
+    "实验3二进制炸弹破解_202610\\support.h": "2bf3d4eec4aacbc3ae1846e90c4777487663e23a3af3236e8e756e0b1045d639",
+    "实验3二进制炸弹破解_202610\\二进制程序破解_操作说明.docx": "30dd78076c1726be5562cfdc5e1991d81aa7dd1e021529b3afad978c00b779c9"
+  },
+  "preserved_original_members": true,
+  "unchanged_template_parts": 21,
+  "six_phases_passed": true,
+  "exit_code": 0
+}

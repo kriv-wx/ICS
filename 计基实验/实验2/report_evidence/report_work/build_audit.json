@@ -1,0 +1,277 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+  "template_sha256": "972f11fed7fbda58267d48452b00872066d03c1ae2b298c0e21e748fdba202f6",
+  "figures": [
+    {
+      "number": 1,
+      "caption": "任务1 排序前的12名学生及8门成绩",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\01_task1_before.png",
+      "pixels": [
+        2260,
+        1200
+      ],
+      "sha256": "d93bd8543cc924c6df3b585adca03c9fd4420a0f28ac8e0f9a25e05b3003d26a"
+    },
+    {
+      "number": 2,
+      "caption": "任务1 按平均分降序排列后的完整记录",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\02_task1_after.png",
+      "pixels": [
+        2260,
+        996
+      ],
+      "sha256": "79a621deacde1b087b8b9c510c596dee98a4a954b2584e759ba8e56660029c1d"
+    },
+    {
+      "number": 3,
+      "caption": "任务1 Debug与Release的函数计时",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\03_task1_timing.png",
+      "pixels": [
+        2260,
+        740
+      ],
+      "sha256": "391231df5d11cebebff0e8f6e24d57e8e4a1455d81ce7cb875564ba9a18802a2"
+    },
+    {
+      "number": 4,
+      "caption": "任务2 汇编与C参考的正确性及两种构建的计时",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\04_task2_timing.png",
+      "pixels": [
+        2260,
+        944
+      ],
+      "sha256": "9fa323e597f09b0d1a29974a23fa19fd0b12a02d3256f1713fdc6f7b87d43a43"
+    },
+    {
+      "number": 5,
+      "caption": "任务3 Release下各实现的正确性及运行时间",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\05_task3_optimizations.png",
+      "pixels": [
+        2260,
+        1098
+      ],
+      "sha256": "de534260888751ff299631c8986f585828ba5c1f6fa19c50b62f2a798340157d"
+    },
+    {
+      "number": 6,
+      "caption": "求平均的84组边界校验及负数反例",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\07_average_validation.png",
+      "pixels": [
+        2260,
+        588
+      ],
+      "sha256": "9bf17685a83831d6df8f7111c64fa6e7badfafce4528b31e1e555cea2c521250"
+    },
+    {
+      "number": 7,
+      "caption": "任务4 Release下六种排序的校验和计时",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\06_task4_algorithms.png",
+      "pixels": [
+        2260,
+        1250
+      ],
+      "sha256": "0c69a74d0e0e30a739f7f0b97d89823ab3d76d05e5c4ad79f32037f2c35ce210"
+    },
+    {
+      "number": 8,
+      "caption": "六种排序在三类4096人数据上的18组完整记录校验",
+      "png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\08_sort_validation.png",
+      "pixels": [
+        2260,
+        1200
+      ],
+      "sha256": "89d6b50c82d4c8ca6c0ed5f2879a80566799f94d9d60db02a1115e58e6a3c674"
+    }
+  ],
+  "timings": {
+    "task1_debug": [
+      {
+        "repeat": 200000,
+        "us": 20043.0,
+        "ns": 100.22
+      },
+      {
+        "repeat": 100000,
+        "us": 7925.0,
+        "ns": 79.25
+      }
+    ],
+    "task1_release": [
+      {
+        "repeat": 200000,
+        "us": 1888.0,
+        "ns": 9.44
+      },
+      {
+        "repeat": 100000,
+        "us": 2383.0,
+        "ns": 23.83
+      }
+    ],
+    "task2_debug": [
+      {
+        "repeat": 200000,
+        "us": 19521.0,
+        "ns": 97.61
+      },
+      {
+        "repeat": 200000,
+        "us": 19774.0,
+        "ns": 98.87
+      },
+      {
+        "repeat": 100000,
+        "us": 7897.0,
+        "ns": 78.97
+      }
+    ],
+    "task2_release": [
+      {
+        "repeat": 200000,
+        "us": 17463.0,
+        "ns": 87.31
+      },
+      {
+        "repeat": 200000,
+        "us": 2066.0,
+        "ns": 10.33
+      },
+      {
+        "repeat": 100000,
+        "us": 2562.0,
+        "ns": 25.62
+      }
+    ],
+    "task3_debug": [
+      {
+        "name": "C 版（任务1）",
+        "us": 52412.0,
+        "ns": 524.12
+      },
+      {
+        "name": "汇编未优化版（任务2）",
+        "us": 35228.0,
+        "ns": 352.28
+      },
+      {
+        "name": "汇编优化1：寄存器与变量绑定",
+        "us": 10454.0,
+        "ns": 104.54
+      },
+      {
+        "name": "汇编优化2：循环展开",
+        "us": 4627.0,
+        "ns": 46.27
+      },
+      {
+        "name": "汇编优化3：SSE 向量指令",
+        "us": 2754.0,
+        "ns": 27.54
+      }
+    ],
+    "task3_release": [
+      {
+        "name": "C 版（任务1）",
+        "us": 4768.0,
+        "ns": 47.68
+      },
+      {
+        "name": "汇编未优化版（任务2）",
+        "us": 36802.0,
+        "ns": 368.02
+      },
+      {
+        "name": "汇编优化1：寄存器与变量绑定",
+        "us": 9980.0,
+        "ns": 99.8
+      },
+      {
+        "name": "汇编优化2：循环展开",
+        "us": 5034.0,
+        "ns": 50.34
+      },
+      {
+        "name": "汇编优化3：SSE 向量指令",
+        "us": 2915.0,
+        "ns": 29.15
+      }
+    ],
+    "task4_debug": [
+      {
+        "name": "基准版：冒泡排序（任务1）",
+        "us": 27752.0,
+        "ns": null
+      },
+      {
+        "name": "优化1：冒泡 + 提前退出标志",
+        "us": 27754.0,
+        "ns": null
+      },
+      {
+        "name": "优化2：选择排序",
+        "us": 4762.0,
+        "ns": null
+      },
+      {
+        "name": "优化3：qsort 直接排结构体",
+        "us": 115.0,
+        "ns": null
+      },
+      {
+        "name": "优化4：qsort 只排指针",
+        "us": 115.0,
+        "ns": null
+      },
+      {
+        "name": "优化5：计数排序",
+        "us": 14.0,
+        "ns": null
+      }
+    ],
+    "task4_release": [
+      {
+        "name": "基准版：冒泡排序（任务1）",
+        "us": 26792.0,
+        "ns": null
+      },
+      {
+        "name": "优化1：冒泡 + 提前退出标志",
+        "us": 26255.0,
+        "ns": null
+      },
+      {
+        "name": "优化2：选择排序",
+        "us": 3699.0,
+        "ns": null
+      },
+      {
+        "name": "优化3：qsort 直接排结构体",
+        "us": 112.0,
+        "ns": null
+      },
+      {
+        "name": "优化4：qsort 只排指针",
+        "us": 109.0,
+        "ns": null
+      },
+      {
+        "name": "优化5：计数排序",
+        "us": 11.0,
+        "ns": null
+      }
+    ]
+  },
+  "source_hashes": {
+    "代码\\build_wsl.sh": "5de611834f39609187aed69c3d9d749762e1fce38e8ad448e7fc9fcc8dd06e07",
+    "代码\\task1.c": "917a24b8d0699d8f7519e67c7ced2bebd92412510403055b9d5ae6dfee58d7e9",
+    "代码\\task2.c": "5d03c99a8728c2ef1aec39640a10130214d2c4dcd84dc1a6e9e844132c5b2f1c",
+    "代码\\task2.s": "a27125252285fe40466b9d97871b813e970d73310d68b4607b419c7bc32ebe3a",
+    "代码\\task3.c": "0dd2fb9d5fe36a7e199e78f9195bcda3c988bbbd987caa8c31eb8614ba9fdf9e",
+    "代码\\task3.s": "df22417423699bb6c0b5598d0a485c7580d07d029da49811eaad8aded52dd22f",
+    "代码\\task4.c": "fdcfd10ffe7910a6a48d12eebcc2871c87665d85f81ee0d64804a400537ded09",
+    "代码\\混合编译说明.md": "a7bf1e2ca466695c02df5bd02eb31bded912d5aa259c15a89d55b9614be6b9f7"
+  },
+  "preserved_original_members": true,
+  "average_validation_cases": 84,
+  "sort_validation_cases": 18
+}

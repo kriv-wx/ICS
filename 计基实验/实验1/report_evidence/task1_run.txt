@@ -1,0 +1,63 @@
+========== 压缩前 old_s ==========
+name = huangwx  age = 19, score = 28, remark = very good
+name = zhang    age = 22, score = 96, remark = Do a good job
+name = wangwu   age = 23, score = 64, remark = just so so
+name = lisi     age = 19, score = 32.25, remark = be careful
+name = nl234    age = 25, score = 1234.5, remark = this is a test
+压缩前的长度：sizeof(old_s) = 1080 字节（每条 216 字节，含 2 字节对齐填充）
+
+========== 压缩结果 ==========
+pack_student_bytebybyte 压缩前 2 人，返回 50 字节
+pack_student_whole      压缩后 3 人，返回 73 字节
+压缩后的长度：total_len = 123 字节
+比 sizeof(old_s) 少 957 字节
+
+紧凑存放时每条记录占的字节数（姓名+1 + 2 + 4 + 备注+1）：
+  [0] huangwx  very good        8 + 2 + 4 + 10 = 24 字节
+  [1] zhang    Do a good job    6 + 2 + 4 + 14 = 26 字节
+  [2] wangwu   just so so       7 + 2 + 4 + 11 = 24 字节
+  [3] lisi     be careful       5 + 2 + 4 + 11 = 22 字节
+  [4] nl234    this is a test   6 + 2 + 4 + 15 = 27 字节
+
+========== 解压后 new_s ==========
+解压人数：5
+name = huangwx  age = 19, score = 28, remark = very good
+name = zhang    age = 22, score = 96, remark = Do a good job
+name = wangwu   age = 23, score = 64, remark = just so so
+name = lisi     age = 19, score = 32.25, remark = be careful
+name = nl234    age = 25, score = 1234.5, remark = this is a test
+
+========== (5) message 前 40 字节 ==========
+68 75 61 6E 67 77 78 00 13 00 00 00 E0 41 76 65 
+72 79 20 67 6F 6F 64 00 7A 68 61 6E 67 00 16 00 
+00 00 C0 42 44 6F 20 61 
+
+========== (6) 第 0 个学生 score 的浮点编码 ==========
+score = 28
+十六进制编码 = 0x41E00000
+二进制编码   = 01000001111000000000000000000000
+               SEEEEEEEEMMMMMMMMMMMMMMMMMMMMMMM
+符号位 S = 0                     （0 正 1 负）
+阶码   E = 131 (0x83)             （减偏置 127 得实际指数 4）
+尾数   M = 0x600000 = 11000000000000000000000
+真值 = 1.11000000000000000000000(二进制) x 2^4 = 28
+内存中的字节（小端）= 00 00 E0 41，与上面的 0x41E00000 一致
+
+========== (7) 结构体中各成员的存放规律 ==========
+结构体数组的元素按声明顺序连续存放：相邻元素地址相差 216 字节 = sizeof(struct student)
+
+以 old_s[0] 为例，各成员在内存中的位置和字节：
+成员    类型        偏移    大小    内存字节                            说明
+name    char[8]     0       8       68 75 61 6E 67 77 78 00             字符串按字节连续存放，以 '\0' 结尾
+age     short       8       2       13 00                               2 字节，低位字节在低地址（小端）
+(填充)  -           10      2       00 00                               为对齐插入
+score   float       12      4       00 00 E0 41                         4 字节，小端 + IEEE 单精度编码
+remark  char[200]   16      200     76 65 72 79 20 67 6F 6F 64 00 ...   字符串，以 '\0' 结尾
+
+存放规律总结：
+  1) 结构体数组的元素按声明顺序连续、等距存放，相邻元素间隔 = 216 字节；
+  2) 字符串（char 数组）按字节顺序存放，以 '\0' 结束；'\0' 之后的字节没有意义，在结构体里残留，在 message 里不再写入；
+  3) short 占 2 字节，低位字节放在低地址，即小端存放：age = 19 存成 13 00；
+  4) float 占 4 字节，同样是小端，并且按 IEEE 单精度编码：score = 28 存成 00 00 E0 41；
+  5) 为了让 float 落在 4 的倍数偏移上，age 之后插入了 2 字节填充（偏移 10~11），
+     所以 sizeof(struct student) = 216；紧凑存放时只写有效字节，第 0 条只要 24 字节。

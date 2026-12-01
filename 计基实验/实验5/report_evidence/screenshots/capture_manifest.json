@@ -1,0 +1,241 @@
+{
+  "method": "Actual interactive WSL bash PTY rendered by xterm; browser screenshot, no reconstructed output",
+  "figures": [
+    {
+      "name": "01_run",
+      "commands": [
+        "./main_sub",
+        "printf 'exit_code=%d\\n' $?",
+        "cmp 01_run.txt 02_run_reverse.txt && cmp 01_run.txt 03_run_static.txt && cmp 01_run.txt 03_run_lazy.txt && cat 16_validation.txt"
+      ],
+      "width": 1128,
+      "height": 458,
+      "usedRows": 17,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\01_run.png"
+    },
+    {
+      "name": "02_globals_assembly",
+      "commands": [
+        "sed -n '8,39p' main.s"
+      ],
+      "width": 1128,
+      "height": 917,
+      "usedRows": 35,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\02_globals_assembly.png"
+    },
+    {
+      "name": "03_nops_locals",
+      "commands": [
+        "objdump -dr --start-address=0x10d --stop-address=0x15a main.o"
+      ],
+      "width": 1128,
+      "height": 993,
+      "usedRows": 38,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\03_nops_locals.png"
+    },
+    {
+      "name": "04_function_calls",
+      "commands": [
+        "objdump -dr --start-address=0x1a4 --stop-address=0x1e1 main.o"
+      ],
+      "width": 1128,
+      "height": 738,
+      "usedRows": 28,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\04_function_calls.png"
+    },
+    {
+      "name": "05_sections",
+      "commands": [
+        "readelf -SW main.o"
+      ],
+      "width": 1128,
+      "height": 1019,
+      "usedRows": 39,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\05_sections.png"
+    },
+    {
+      "name": "06_data_bss",
+      "commands": [
+        "readelf -x .data main.o",
+        "readelf -sW main.o | awk 'NR==3 || $7==3 || $7==4'",
+        "readelf -x .bss main.o"
+      ],
+      "width": 1128,
+      "height": 636,
+      "usedRows": 24,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\06_data_bss.png"
+    },
+    {
+      "name": "07_pointer_relocations",
+      "commands": [
+        "readelf -x .data.rel.local -x .data.rel main.o",
+        "readelf -rW main.o | sed -n '/Relocation section.*rela.data.rel.local/,/Relocation section.*rela.debug_info/p' | head -n -1"
+      ],
+      "width": 1128,
+      "height": 636,
+      "usedRows": 24,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\07_pointer_relocations.png"
+    },
+    {
+      "name": "08_string_table",
+      "commands": [
+        "readelf -p .strtab main.o"
+      ],
+      "width": 1128,
+      "height": 713,
+      "usedRows": 27,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\08_string_table.png"
+    },
+    {
+      "name": "09_text_bytes",
+      "commands": [
+        "readelf -x .text main.o | tail -n 11",
+        "objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o"
+      ],
+      "width": 1128,
+      "height": 891,
+      "usedRows": 34,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\09_text_bytes.png"
+    },
+    {
+      "name": "10_text_relocations",
+      "commands": [
+        "readelf -rW main.o | sed -n '/Relocation section.*rela.text/,/Relocation section.*rela.data.rel.local/p' | head -n -1"
+      ],
+      "width": 1128,
+      "height": 942,
+      "usedRows": 36,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\10_text_relocations.png"
+    },
+    {
+      "name": "11_symbols",
+      "commands": [
+        "readelf -sW main.o"
+      ],
+      "width": 1128,
+      "height": 968,
+      "usedRows": 37,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\11_symbols.png"
+    },
+    {
+      "name": "12_rodata_printf",
+      "commands": [
+        "readelf -x .rodata main.o",
+        "objdump -dr --start-address=0x186 --stop-address=0x1a4 main.o"
+      ],
+      "width": 1128,
+      "height": 738,
+      "usedRows": 28,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\12_rodata_printf.png"
+    },
+    {
+      "name": "13_link_order",
+      "commands": [
+        "nm -n main_sub | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\\.0)$'",
+        "nm -n sub_main | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\\.0)$'"
+      ],
+      "width": 1128,
+      "height": 687,
+      "usedRows": 26,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\13_link_order.png"
+    },
+    {
+      "name": "14_before_after_link",
+      "commands": [
+        "objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o",
+        "objdump -d --start-address=0x136d --stop-address=0x1394 main_sub"
+      ],
+      "width": 1128,
+      "height": 1070,
+      "usedRows": 41,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\14_before_after_link.png"
+    },
+    {
+      "name": "15_static_dynamic",
+      "commands": [
+        "stat -c '%n: %s bytes' main_sub main_static",
+        "readelf -h main_sub main_static | grep -E 'File:|Type:'",
+        "readelf -l main_sub main_static | grep -E 'File:|INTERP|DYNAMIC|interpreter'",
+        "readelf -d main_sub main_static | grep -E 'File:|NEEDED|BIND_NOW|FLAGS_1|no dynamic'",
+        "cmp 01_run.txt 03_run_static.txt && echo STATIC_OUTPUT_MATCHES"
+      ],
+      "width": 1128,
+      "height": 713,
+      "usedRows": 27,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\15_static_dynamic.png"
+    },
+    {
+      "name": "16_printf_dynamic",
+      "commands": [
+        "readelf -rW main_sub | grep -E 'Offset|printf'",
+        "readelf -d main_sub | grep -E 'NEEDED|BIND_NOW|FLAGS_1'",
+        "objdump -d -j .plt.sec main_sub | sed -n '/<printf@plt>/,+3p'",
+        "ldd ./main_sub"
+      ],
+      "width": 1128,
+      "height": 509,
+      "usedRows": 19,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\16_printf_dynamic.png"
+    },
+    {
+      "name": "17_printf_now",
+      "commands": [
+        "gdb -q -batch -x binding.gdb ./main_sub"
+      ],
+      "width": 1128,
+      "height": 713,
+      "usedRows": 27,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\17_printf_now.png"
+    },
+    {
+      "name": "18_printf_lazy",
+      "commands": [
+        "gdb -q -batch -x binding.gdb ./main_lazy"
+      ],
+      "width": 1128,
+      "height": 713,
+      "usedRows": 27,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\18_printf_lazy.png"
+    },
+    {
+      "name": "19_elf_header",
+      "commands": [
+        "readelf -h main.o"
+      ],
+      "width": 1128,
+      "height": 611,
+      "usedRows": 23,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\19_elf_header.png"
+    },
+    {
+      "name": "20_exec_symbols",
+      "commands": [
+        "readelf -sW main_sub | sed -n '/Symbol table.*symtab/,$p' | awk 'NR<=2 || $8 ~ /^(main$|fcount$|fsub$|fadd$|check_gcc_condition$|init_|uninit_|extern_int$|gv$|count[.]0$|printf@)/'"
+      ],
+      "width": 1128,
+      "height": 738,
+      "usedRows": 28,
+      "cols": 100,
+      "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\20_exec_symbols.png"
+    }
+  ]
+}

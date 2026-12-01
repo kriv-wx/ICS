@@ -1,0 +1,13 @@
+Breakpoint 1 at 0x1c0c
+Breakpoint 2 at 0x1cf1
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+func4: x=14, low=0, high=14
+func4: x=14, low=8, high=14
+func4: x=14, low=12, high=14
+func4: x=14, low=14, high=14
+
+phase_4: parsed inputs and actual return code
+0x7fffffffe0a4:	14	7
+$1 = 7
+[Inferior 1 (process 515) exited normally]

@@ -1,0 +1,294 @@
+    374 /lib64/ld-linux-x86-64.so.2
+    3b3 mgUa
+    581 fgets
+    587 strcpy
+    58e stdin
+    594 puts
+    599 __stack_chk_fail
+    5aa exit
+    5af fopen
+    5b5 __isoc23_sscanf
+    5c5 strlen
+    5cc __ctype_b_loc
+    5da __libc_start_main
+    5ec __cxa_finalize
+    5fb getenv
+    602 printf
+    609 __isoc99_sscanf
+    619 libc.so.6
+    623 GLIBC_2.3
+    62d GLIBC_2.7
+    637 GLIBC_2.4
+    641 GLIBC_2.38
+    64c GLIBC_2.34
+    657 GLIBC_2.2.5
+    663 _ITM_deregisterTMCloneTable
+    67f __gmon_start__
+    68e _ITM_registerTMCloneTable
+   11d1 PTE1
+   126b u+UH
+   1667 APWM
+   18da N~YH
+   1918 ***truncH
+   1922 ated***
+   2008 The student number has 10 characters, such as U202515123 
+   2042 welcome  %s 
+   2050  gcc  -g -o binarybomb -D U* bomb.c  support.c  phase.o
+   2088  U* : * is the last number of your Student Id . 
+   20c0  example :  U202515123  ->   -D U3 . 
+   20e8 %s: Error: Couldn't open %s
+   2105 Usage: %s [<input_file>]
+   211f Input your Student ID : 
+   2138 You have 3 bombs to defuse! 
+   2158 Gate 1 :  input a string that meets the requirements. 
+   218f Phase 1 passed! 
+   21a0 Gate 2 :  input six intergers that meets the requirements. 
+   21dc Phase 2 passed! 
+   21ed Gate 3 :  input 2 intergers. 
+   220b Phase 3 passed! 
+   2220 Congratulations! You've finished the experiment. No need to crack the later levels.
+   2278 Gate 4 :  input 2 intergers and a string. 
+   22a3 Phase 4 passed! 
+   22b4 Gate 5 :  input  a string. 
+   22d0 Phase 5 passed! 
+   22e1 Gate 6 :  input 6 intergers. 
+   22ff Phase 6 passed! 
+   2310 Congratulations! You have passed all the tests! 
+   2341 Invalid phase%s
+   2352 %d %d %d %d %d %d
+   2364 Error: Premature EOF on stdin
+   2382 GRADE_BOMB
+   238d Error: Input line too long
+   23a9  BOOM !  
+   23b3  You failed 
+   23c0 %d %d
+   23f0 bruins
+   2507 9*3$"
+   3020 Welcome to defuse the bombs
+   3052 Computer System Foundation
+   3084 Instructions Set Architecture
+   30b6 Assemble Language
+   30e8 Application Binary Interface
+   311a Operating System
+   314c Where there is a will, there is a way
+   317e The future will be better tomorrow
+   31b0 Interest is the best teacher
+   31e2 Believe in yourself
+   3330 maduiersnfotvbyl8
+   3468 GCC: (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+   348e GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+   46c7 printf
+   46ce __off_t
+   46d6 _IO_read_ptr
+   46e3 _chain
+   46ea size_t
+   46f1 _shortbuf
+   46fb _IO_buf_base
+   4708 long long unsigned int
+   471f read_line
+   4729 userid
+   4730 long long int
+   473e _fileno
+   4746 _IO_read_end
+   4753 _flags
+   475a _IO_buf_end
+   4766 _cur_column
+   4772 _IO_codecvt
+   477e _old_offset
+   478a infile
+   4791 initialize_bomb
+   47a1 _IO_marker
+   47ac _short_backupbuf
+   47bd _freeres_buf
+   47ca strlen
+   47d1 _IO_write_ptr
+   47df short unsigned int
+   47f2 _IO_save_base
+   4800 stdin
+   4806 strcpy
+   480d _lock
+   4813 _flags2
+   481b _mode
+   4821 phase_4
+   4829 _IO_write_end
+   4837 _prevchain
+   4842 _IO_lock_t
+   484d _IO_FILE
+   4856 __uint64_t
+   4861 fopen
+   4867 _markers
+   4870 unsigned char
+   487e short int
+   4888 _IO_wide_data
+   4896 _vtable_offset
+   48a5 GNU C23 15.2.0 -mtune=generic -march=x86-64 -g -fasynchronous-unwind-tables -fstack-protector-strong -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all
+   4950 input
+   4956 __off64_t
+   4960 _IO_read_base
+   496e _IO_save_end
+   497b _unused2
+   4984 _unused3
+   498d argv
+   4992 exit
+   4997 phase_1
+   499f phase_2
+   49a7 phase_3
+   49af studentid
+   49b9 phase_5
+   49c1 phase_6
+   49c9 _IO_backup_base
+   49d9 argc
+   49de _freeres_list
+   49ec main
+   49f1 _IO_write_base
+   4a00 _total_written
+   4a0f _IScntrl
+   4a18 skip
+   4a1d explode_bomb
+   4a2a _ISgraph
+   4a33 _ISpunct
+   4a3c _ISprint
+   4a45 invalid_phase
+   4a53 read_six_numbers
+   4a64 string_length
+   4a72 strings_not_equal
+   4a84 _ISdigit
+   4a8d getenv
+   4a94 fgets
+   4a9a num_input_strings
+   4aac _ISblank
+   4ab5 _ISalnum
+   4abe _ISspace
+   4ac7 aString
+   4acf blank_line
+   4ada numScanned
+   4ae5 _ISlower
+   4aee _ISxdigit
+   4af8 __isoc23_sscanf
+   4b08 string1
+   4b10 string2
+   4b18 __ctype_b_loc
+   4b26 _ISupper
+   4b2f _ISalpha
+   4b38 /mnt/c/Users/hwx/Desktop/
+   4b92 _202610
+   4b9a bomb.c
+   4ba1 /usr/lib/gcc/x86_64-linux-gnu/15/include
+   4bca /usr/include/x86_64-linux-gnu/bits
+   4bed /usr/include/x86_64-linux-gnu/bits/types
+   4c16 /usr/include
+   4c23 stddef.h
+   4c2c types.h
+   4c34 struct_FILE.h
+   4c42 stdio.h
+   4c4a support.h
+   4c54 string.h
+   4c5d stdlib.h
+   4c66 support.c
+   4c70 ctype.h
+   5549 Scrt1.o
+   5551 __abi_tag
+   555b crtstuff.c
+   5566 deregister_tm_clones
+   557b __do_global_dtors_aux
+   5591 completed.0
+   559d __do_global_dtors_aux_fini_array_entry
+   55c4 frame_dummy
+   55d0 __frame_dummy_init_array_entry
+   55ef bomb.c
+   55f6 support.c
+   5600 phases.c
+   5609 array.0
+   5611 __FRAME_END__
+   561f _DYNAMIC
+   5628 __GNU_EH_FRAME_HDR
+   563b _GLOBAL_OFFSET_TABLE_
+   5651 skip
+   5656 getenv@GLIBC_2.2.5
+   566d __libc_start_main@GLIBC_2.34
+   568a _ITM_deregisterTMCloneTable
+   56a6 strcpy@GLIBC_2.2.5
+   56b9 __isoc23_sscanf@GLIBC_2.38
+   56d8 puts@GLIBC_2.2.5
+   56e9 stdin@GLIBC_2.2.5
+   56fb _edata
+   5702 studentid
+   571c _fini
+   5722 strlen@GLIBC_2.2.5
+   5735 __stack_chk_fail@GLIBC_2.4
+   5750 num_input_strings
+   5762 printf@GLIBC_2.2.5
+   5775 phase_5
+   577d blank_line
+   5788 phase_3
+   5790 phase_1
+   5798 invalid_phase
+   57a6 node3
+   57ac fgets@GLIBC_2.2.5
+   57be explode_bomb
+   57cb node1
+   57d1 __data_start
+   57de node5
+   57e4 __gmon_start__
+   57f3 fun7
+   57f8 __dso_handle
+   5805 _IO_stdin_used
+   5818 func4
+   5821 string_length
+   582f __isoc99_sscanf@GLIBC_2.7
+   5851 _end
+   5856 special
+   585e infile
+   5865 __bss_start
+   5871 main
+   5882 read_line
+   5890 strings_not_equal
+   58a2 phase_4
+   58aa fopen@GLIBC_2.2.5
+   58bc phase_6
+   58c4 phase_2
+   58cc exit@GLIBC_2.2.5
+   58dd __TMC_END__
+   58e9 _ITM_registerTMCloneTable
+   5903 node2
+   5909 node4
+   590f node6
+   5915 __cxa_finalize@GLIBC_2.2.5
+   5930 _init
+   5936 read_six_numbers
+   594b initialize_bomb
+   595b __ctype_b_loc@GLIBC_2.3
+   5974 .symtab
+   597c .strtab
+   5984 .shstrtab
+   598e .note.gnu.build-id
+   59a1 .interp
+   59a9 .gnu.hash
+   59b3 .dynsym
+   59bb .dynstr
+   59c3 .gnu.version
+   59d0 .gnu.version_r
+   59df .rela.dyn
+   59e9 .rela.plt
+   59f3 .init
+   59f9 .plt.got
+   5a02 .plt.sec
+   5a0b .text
+   5a11 .fini
+   5a17 .rodata
+   5a1f .eh_frame_hdr
+   5a2d .eh_frame
+   5a37 .note.gnu.property
+   5a4a .note.ABI-tag
+   5a58 .init_array
+   5a64 .fini_array
+   5a70 .dynamic
+   5a79 .data
+   5a7f .bss
+   5a84 .comment
+   5a8d .debug_aranges
+   5a9c .debug_info
+   5aa8 .debug_abbrev
+   5ab6 .debug_line
+   5ac2 .debug_str
+   5acd .debug_line_str

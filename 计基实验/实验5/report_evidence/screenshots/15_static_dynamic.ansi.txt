@@ -1,0 +1,24 @@
+stat -c '%n: %s bytes' main_sub main_static
+[?2004lmain_sub: 20344 bytes
+main_static: 825264 bytes
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ readelf -h main_sub main_static | grep -E 'File:|Type:'
+[?2004lFile: main_sub
+  Type:                              DYN (Position-Independent Executable file)
+File: main_static
+  Type:                              EXEC (Executable file)
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ readelf -l main_sub main_static | grep -E 'File:|INTERP|DYNAMIC|interpreter'
+[?2004lFile: main_sub
+  INTERP         0x0000000000000374 0x0000000000000374 0x0000000000000374
+      [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
+  DYNAMIC        0x0000000000002da8 0x0000000000003da8 0x0000000000003da8
+File: main_static
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ readelf -d main_sub main_static | grep -E 'File:|NEEDED|BIND_NOW|FLAGS_1|no dynamic'
+[?2004lFile: main_sub
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE
+File: main_static
+There is no dynamic section in this file.
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ cmp 01_run.txt 03_run_static.txt && echo STATIC_OUTPUT_MATCHES
+[?2004lSTATIC_OUTPUT_MATCHES
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

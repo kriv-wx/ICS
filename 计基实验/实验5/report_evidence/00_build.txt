@@ -1,0 +1,10 @@
+UTC run time: 2026-11-15 07:49:06
+Linux LAPTOP-OKVRH2BT 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1
+GNU ld (GNU Binutils for Ubuntu) 2.46
+f78be82949402a077fad11d8b76abf1aa3f0fc1681b885f70a952f165a325cf1  main.c
+76b6b1a071876a7723cb71cbb173e40016c64d18c013bc0ca3dc8bff1c3b940f  sub.c
+BUILD PASS: preprocessing, assembly, objects and four executables

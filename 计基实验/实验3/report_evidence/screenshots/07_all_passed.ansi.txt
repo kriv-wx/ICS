@@ -1,0 +1,30 @@
+cat answers_all.txt
+[?2004lU202514828
+Interest is the best teacher
+8 2 10 12 22 34
+8 100
+14 7
+mfcdhg
+2 5 6 3 1 4
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ ./bomb_U8 answers_all.txt
+[?2004lInput your Student ID : 
+welcome  U202514828 
+You have 3 bombs to defuse! 
+Gate 1 :  input a string that meets the requirements. 
+Phase 1 passed! 
+Gate 2 :  input six intergers that meets the requirements. 
+Phase 2 passed! 
+Gate 3 :  input 2 intergers. 
+Phase 3 passed! 
+Congratulations! You've finished the experiment. No need to crack the later levels.
+
+Gate 4 :  input 2 intergers and a string. 
+Phase 4 passed! 
+Gate 5 :  input  a string. 
+Phase 5 passed! 
+Gate 6 :  input 6 intergers. 
+Phase 6 passed! 
+Congratulations! You have passed all the tests! 
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ printf 'exit_code=%d\n' $?
+[?2004lexit_code=0
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

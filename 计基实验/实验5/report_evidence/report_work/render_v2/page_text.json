@@ -1,0 +1,132 @@
+[
+  {
+    "page": 1,
+    "text": "课 程 实 验 报 告\n课程名称： 计算机系统基础\n实验名称：\nELF 文件与程序链接\n院 系 ：计算机科学与技术\n专业班级 ：\n学 号 ： U202514828\n姓 名 ： 黄韦翔\n指导教师 ：\n2026 年 11 月 15 日",
+    "images": 1
+  },
+  {
+    "page": 2,
+    "text": "一、实验目的与要求\n通过对给定的源程序进行编译，阅读和分析编译生成的汇编语言程序、可\n重定位的目标文件、可执行目标文件，加深对编译过程、目标文件主要节（节\n中的内容、节与节的关系）、目标文件的生成、以及链接的理论知识的理解。\n（1）区分.c源文件、.i预处理文件、.s汇编文件、.o目标文件、可执行\nELF 文件差异；\n（2）掌握可重定位目标文件中，文件头、节头表、 .text、 .data、\n.bss、.rodata、.symtab、 .rel.text、 .rel.data、 .strtab等节中的核心\n组成成份；\n(3) 掌握一个程序中哪些标识符是符号，掌握符号表中各符号所包含的信\n息，包括符号的类型、符号定义的位置（节）、符号的值、符号的大小、绑定属\n性，以及与 strtab 的关系；\n（4）掌握重定位节 .rel.text、 .rel.data 的各条目的信息组成；对于汇\n编程序，能否确定哪些地方需要重定位；\n（5）对比可重定位目标文件与可执行目标文件的差异；\n（6）掌握符号重定位原理、未定义符号地址填充过程；\n（7）能够找出静态链接、动态链接生成可执行程序的差异；\n（8）理解地址无关代码 PIC、动态库共享内存机制。\n实验环境：Ubuntu\n工具：GCC、GDB、readelf、hexdump、objdump等。\n二、实验内容\n给定了源程序 main.c、sub.c。学生要按要求对 main.c 中的两处进行修\n改： char init_gstr1[12]=\"U202415001\" // 请换成自己的学号\n__asm__ __volatile__(\".rept # \\n nop \\n .endr \\n\");\n// 将 # 换成学号的最后 1位\n在编译时，注意带上 编译开关 -D U* ， * 为学号的最后一位\n任务1 从 C 程序到汇编语言程序的实践\n使用 gcc -S -fverbose-asm -D U* main.c -o main.s",
+    "images": 0
+  },
+  {
+    "page": 3,
+    "text": "（1）以具体的示例（如 init_gstr1，uninit_gstr2），介绍全局变量汇编\n程序中的表示方式，以及在什么情况下会放在 .data 段，何时又会放在 .bss\n段。\n（2）以函数调用语句为例，给出 C 语句与汇编语句的对应关系。\n（3）以具体的 C语句及对应的汇编语句为例，说明全局变量与局部变量在\n汇编程序中的表达形式的差异。\n任务2 可重定位目标文件解析\ngcc -c -g -D U* main.c -o main.o\n1、节头表\nreadelf -S -W main.o ; 描述 main.o 中主要有哪些节，各节包含哪些信\n息（各列的含义）;\n2、与全局变量及静态局部变量相关的节\n（1） readelf -x .data main.o\n或objcopy -O binary --only-section=.data main.o /dev/stdout | hexdump -C\n显示数据节(.data) 的内容，指出显示的内容与定义变量时的初始\n化值的对应关系；\n（2） readelf -s main.o | awk ‘$7==3 || NR==3’\n显示符号表中在.data节定义了哪些符号；指出符号的位置\n（value）与 .data 中的位置关系；\n（3） 使用 readelf 显示未初始化数据节(.bss) 中包含的符号， 研究为\n什么这些符号会放在 .bss 节；\n（4） 展示 .data.rel.local、 .rela.data.rel.local 、.data.rel\n.rela.data.rel 中包含的内容， 说明什么样的全局变量会出现在相\n应的节中；\n（5） 显示.strtab 节，说明在 .strtab 中出现了哪些种类的变量的名称。\n（6） 描述一个全局变量定义语句，在可重定位目标文件的哪些节各会生成\n哪些信息。\n3、代码节及代码节的重定位节\n（1） 显示 .text 节 以及 .rela.text 节的内容，描述其对应关系（重\n定位节包含的核心信息内容）；\n（2） 显示符号表中在.text节定义了哪些符号。\n4、符号表节\n（1）显示符号表，指出符号表中各列的含义；\n（2）指出有哪些符号是未定义的，说明为什么这些符号未定义。",
+    "images": 0
+  },
+  {
+    "page": 4,
+    "text": "5、只读节\n（1）显示 .rodata 中的内容，描述程序中有哪些内容会放到 .rodata 节\n中；\n（2）以 printf 的函数调用示例（例如： printf(\"display\ninit_gstr1 : %s \\n\", init_gstr1); ），说明格式串的首地址是如何定位\n的。\n任务3 可执行目标文件解析\ngcc -g -D U* main.c sub.c -o main_sub\ngcc -g -D U* sub.c main.c -o sub_main\n（1） 比较两个文件（main_sub、 sub_main）中，全局变量的排列顺序，函\n数的排列顺序，探讨链接时符号地址确定规律；\n（2） 显示可执行文件的符号表，指出符号表中各符号的地址与可重定位目\n标文件中各符号地址的差异；\n（3） 以main函数的汇编语言代码为例，说明可执行文件中机器语言语句与\n可重定位目标文件中的机器语言语句（包括机器码，反汇编语句）有\n什么差别。\n（4） 解释符号定义、符号绑定、符号引用、重定位的基本概念。\n（5） 描述生成可执行程序的基本过程。\n任务4 静态链接生成执行程序\n比较静态链接与动态链接生成的可执行程序的差异。\n任务5 研究动态链接库中的函数(如printf)的定位方法",
+    "images": 0
+  },
+  {
+    "page": 5,
+    "text": "三、实验记录及问题回答\n实验准备与整体运行结果\n本实验围绕main.c、sub.c完成汇编生成、可重定位ELF解析、两种链接顺序比\n较、静态链接，以及printf运行时地址定位。四种可执行程序均编译成功，运行输出\n完全一致，最终输出sum = 20并正常退出。以下截图和数值来自本次实际执行。\n实验环境为WSL 2中的Ubuntu 26.04.1 LTS，x86-64小端系统；GCC 15.2.0、\nGNU Binutils 2.46、GDB 17.1。使用readelf、objdump、nm、objcopy、hexdump分\n析文件；反汇编统一采用AT&T语法，操作数顺序为“源、目的”。\n个人化设置为学号U202514828、姓名拼音HuangWeixiang，内联汇编使用.rept\n8，所有编译命令均带-D U8。uninit_gstr2容量为16字节，可容纳12个姓名字母及\n结尾空字符。生成文件统一放在report_evidence中。\n图1 程序实际输出、退出码0与四种构建结果一致\nfcount中的自动变量x每次进入函数都从0开始，因此两次输出均为1；静态\ncount保留前次值，依次为1、2。fadd中返回值由uninit_gv2 + 10形成，并未计算\n形参x + y：它先将uninit_gv2置10，所以两次返回均为20。main先求15 + 17，随\n后多次覆盖sum，最后一次通过函数指针调用fadd得到20。",
+    "images": 1
+  },
+  {
+    "page": 6,
+    "text": "任务1 从 C程序到汇编语言程序\n1.1 全局变量与.data、.bss的表示\ngcc -S -fverbose-asm -D U8 main.c -o report_evidence/main.s\ninit_gstr1是可写字符数组，带非零初值，编译到.data。图2中的标签给出对象\n起点，.globl使该符号可参与跨文件链接，.type说明OBJECT类型，.size给出12字\n节大小，.align表示对齐要求。.string写入学号及结尾空字符，随后.zero 1补足数\n组容量。\n图2 全局整数、已初始化字符串和未初始化字符串的汇编表示\nuninit_gstr2具有静态存储期，未显式初始化，按C规则在程序开始时为全零；\n本次用.bss中的.zero 16描述其空间。.bss属于NOBITS节，目标文件不保存这16个\n零字节的有效载荷，装载时分配并清零。显式初始化为0的静态存储期对象通常也可\n放入.bss，如fcount的static int count=0；是否带有等号并不能单独决定节归属。",
+    "images": 1
+  },
+  {
+    "page": 7,
+    "text": "任务1 全局变量与自动局部变量\n1.2 同一段C代码中的不同寻址方式\nmain中的lv1=15、lv2=17、sum=0分别对应图3中0x124、0x12b、0x132处的\nmovl；其位置是-0xc(%rbp)、-0x8(%rbp)、-0x4(%rbp)，属于本次调用的栈帧。\nsum=lv1+lv2对应0x139至0x141的两次读取、add及写回。这里的偏移是本次未优化\n构建的结果。\n图3 8条NOP、自动局部变量的栈访问与全局变量的RIP相对访问\ninit_gv1=20对应0x144处movl $0x14,0x0(%rip)，uninit_gv2=init_gv1对应\n0x14e、0x154处读写。全局对象以符号和节中存储空间表示，经RIP相对位移访问；\n此时位移尚未确定，旁边列出重定位记录。自动局部变量经栈帧偏移访问，不需要为\n它们分配.data或.bss对象。静态局部count是例外：作用域在函数内，但存储期贯\n穿整个程序。\n0x11c至0x123连续8个字节均为90，反汇编为8条nop，与学号末位8一致。它\n们不读写程序变量，仅用于在机器代码中验证个人化设置。",
+    "images": 1
+  },
+  {
+    "page": 8,
+    "text": "任务1 C 函数调用与机器指令\n1.3 直接调用、内部静态函数与函数指针调用\nx86-64 System V调用约定中，前两个int形参通过EDI、ESI传入，int返回值\n在EAX。图4的0x1a4读取init_gv1，0x1aa读取lv1，0x1ad、0x1af把两者放入\nESI、EDI，0x1b1的call对应sum=fadd(init_gv1,lv1)，随后把EAX写回sum。\n图4 main中三种函数调用的实测机器码与重定位\nsum=fsub(50,30)对应ESI=0x1e、EDI=0x32和0x1c3的直接call。fsub为本文件\n的static函数，同处输入.text节，汇编阶段即可计算相对距离，机器码为e8 80 fe\nff ff，调用处没有重定位项。\nsum=init_gfp1(50,30)先在0x1cb读取全局函数指针，再通过call *%rax间接调\n用；对init_gfp1存储位置的访问需要重定位，间接call指令本身不携带fadd的相\n对位移。fadd的地址另由指针初值对应的.rela.data.rel记录确定。",
+    "images": 1
+  },
+  {
+    "page": 9,
+    "text": "任务2 可重定位目标文件解析\n2.1 ELF文件头\ngcc -c -g -D U8 main.c -o report_evidence/main.o\nreadelf -h report_evidence/main.o\n图5 main.o的ELF文件头及节头表入口\n文件魔数以7f 45 4c 46开头；Class=ELF64、Data=little endian说明64位小\n端格式；Type=REL表示可重定位文件，Machine为x86-64。Version为1，OS/ABI为\nSystem V，ABI Version为0，Flags为0。\nEntry=0，程序头表起点、条目大小和数量均为0，说明main.o尚未形成可装载执\n行映像。ELF头大小为64字节；节头表从文件偏移6352（0x18d0）开始，共27项，\n每项64字节；节名字符串表索引26指向.shstrtab。文件头给出各表的位置，节头表\n再给出每个节的位置和性质。\n节与装载段的区别\n节服务于编译和链接，如.text、.data、.symtab；程序头描述运行装载的段，如\nPT_LOAD、PT_INTERP。可执行文件会把若干属性相近的节组织到装载段中。readelf -\nS查看节，readelf -l查看段，两种视角的条目不能混为一谈。\n调试与附加信息节\n-g还产生.debug_info、.debug_abbrev、.debug_line、.debug_str等DWARF信\n息及相应重定位；.eh_frame记录栈展开信息；.comment记录编译器标\n识；.note.GNU-stack与.note.gnu.property提供栈及体系结构属性说明。这些信息\n的用途不同，并非所有节都要装载到运行地址空间。",
+    "images": 1
+  },
+  {
+    "page": 10,
+    "text": "任务2 节头表及各列含义\n图6 main.o全部27个节头及属性\nNr为节索引，Name为节名；Type为节类型（PROGBITS存放字节，NOBITS只描述\n空间，RELA存放带显式加数的重定位项）；Address为节虚拟地址，Off为文件内偏\n移，Size为节字节数，ES为固定条目大小。main.o中各节Address均为0，最终虚拟\n地址尚待链接。\nFlg是属性：A表示装载时分配，W表示可写，X表示可执行，M/S表示可合并的字\n符串数据；Lk为关联节索引，Inf含义随类型变化，Al为对齐要求。例如.rela.text\n的Lk=24关联.symtab，Inf=1表示修补.text；.symtab的Lk=25关联.strtab，\nInf=12表示首个非LOCAL符号的索引。\n本次.text保存513字节代码；.data保存普通非零初值；.bss保存零初始化空\n间；.data.rel.local与.data.rel保存需重定位的指针初值，配套.rela节说明如何\n填址；.rodata保存只读常量；.symtab、.strtab、.shstrtab分别保存符号条目、符\n号名、节名。",
+    "images": 1
+  },
+  {
+    "page": 11,
+    "text": "任务2 全局变量和静态局部变量\n2.2 .data的字节、初值与符号偏移\n图7 .data十六进制内容、数据对象符号与.bss无文件数据\nValue（节内偏\n对象 大小 对应内容\n移）\ninit_gv1 0x00 4 0a 00 00 00，即10\ninit_gstr1 0x08 12 学号ASCII串及两个00\ninit_garr1 0x18 12 11、12、13，分别占4字节\ngv 0x24 4 06 00 00 00，即宏展开后的6\nreadelf左端的0x00、0x10、0x20是节内行起点，每行16字节，右端是可打印字\n符。.data总长0x28；0x04至0x07、0x14至0x17等空隙用于对齐。Value与.data中\n的对象起点相同；例如init_garr1的文件位置为.data文件偏移0x248 + 0x18 =\n0x260。\n2.3 .bss中的符号及放置原因\nNdx=4的OBJECT包括uninit_gv2(0x00/4)、uninit_gstr2(0x10/16)、\nuninit_garr2(0x20/12)、uninit_gp2(0x30/8)、uninit_gfp2(0x38/8)、\ncount.0(0x40/4)；括号为节内偏移/字节数。它们均按规则零初始化，count.0是\nfcount中的静态局部变量，绑定为LOCAL。.bss总长0x44而无可转储数据，对齐空隙\n同样计入空间大小。",
+    "images": 1
+  },
+  {
+    "page": 12,
+    "text": "任务2 指针初值及配套重定位\n2.4 .data.rel.local与.data.rel\n图8 两种指针数据节及R_X86_64_64重定位条目\n指针对象 存储节与偏移 重定位目标\ninit_gp1 .data.rel.local + 0 init_gv1 + 0\ninit_gp2 .data.rel.local + 8 uninit_gv2 + 0\ninit_gfp1 .data.rel + 0 fadd + 0\n两个数据节分别占16、8字节，每个指针8字节。转储中初值均为0，并提示尚未\n应用重定位：这些0是待填地址的占位，不能解释为源程序初始化成NULL。对应\n的.rela.data.rel.local有两项，.rela.data.rel有一项。\n本次GCC把指向本文件定义对象的init_gp1、init_gp2放到.data.rel.local，\n把指向外部定义函数fadd的init_gfp1放到.data.rel。“local”是节命名中的分\n类；init_gp1、init_gp2自身在符号表中仍是GLOBAL，不等同于LOCAL绑定。\nOffset给出需要改写的指针槽在目标数据节中的位置；Type=R_X86_64_64要求写\n入64位地址，值为符号地址加Addend，本例Addend均为0。链接器先确定目标符号\n位置，再填入各指针初值。对于PIE，涉及装载基址的地址仍可能保留为动态重定位，\n运行装载时再完成调整。",
+    "images": 1
+  },
+  {
+    "page": 13,
+    "text": "任务2 字符串表与全局定义的信息分布\n2.5 .strtab中有哪些名称\n图9 .strtab中的文件名、全局名称、静态局部名称和外部引用\n.strtab保存以空字符结束的符号名字符串。左侧方括号数字是十六进制字符串偏\n移，如init_gv1位于0x15、init_gstr1位于0x29；.symtab条目的st_name保存该\n偏移，再到.strtab取出名称。它不是变量运行值的存储区，学号本身位于.data，\nprintf格式串位于.rodata。\n这里既有全局对象名、全局函数名，也有static函数fsub和静态局部count.0，\n以及未在本文件定义的fadd、printf、extern_int等引用名；还包含main.c文件\n名。自动局部x、lv1、lv2、sum等没有作为独立OBJECT进入本文件的.symtab，调试\n名称可保存在DWARF中。NUMBER已被预处理为6，也不是链接符号。.shstrtab则专门\n保存节名。\n2.6 一个全局定义如何影响多个节\nint init_gv1=10在.data写入4字节初值，在.symtab产生Value=0、Size=4、\nOBJECT/GLOBAL、Ndx=3的定义，在.strtab保存init_gv1名称；-g还记录其类型及源\n代码位置。代码访问它时生成.rela.text记录，另一个指针以&init_gv1初始化时生\n成.rela.data.rel.local记录。数据、符号属性、名称、引用修补信息由这些节配合\n表达。",
+    "images": 1
+  },
+  {
+    "page": 14,
+    "text": "任务2 代码节与机器码\n2.7 .text及重定位字段的位置\n图10 .text机器码节选与两种直接调用的反汇编\n.text中的字节按指令编码排列，原始转储本身不区分“操作码”“立即数”“位\n移”；需结合objdump反汇编解释。以0x1b1处e8 00 00 00 00为例，e8是相对\ncall操作码，随后0x1b2至0x1b5的4字节位移待重定位。objdump临时显示的1b6\n只是零位移导致的下一条地址，并非fadd的最终入口。\n图10中fsub调用的e8 80 fe ff ff则包含已知的负位移：目标0x48减去下一\n条地址0x1c8，得到-0x180。它与调用指令一起移动时距离不变，故该调用不需\n要.rela.text条目。\n在.text定义的函数 Value Size（字节） 绑定\nfcount 0x000 72 GLOBAL\nfsub 0x048 175 LOCAL\nmain 0x0f7 266 GLOBAL\n三个函数的起点和长度与图12的完整符号表相符，72 + 175 + 266 = 513，\n即.text的0x201字节。fadd与check_gcc_condition只在本文件被引用，其定义位\n于sub.o。",
+    "images": 1
+  },
+  {
+    "page": 15,
+    "text": "任务2 .rela.text 与代码的对应关系\n图11 .rela.text的全部29条重定位记录\nOffset是.text内待修补字段的起点，通常不等于指令首地址；Info高32位\n是.symtab符号索引，低32位是重定位类型；Type说明计算方式；Symbol’s Value\n是输入符号表中的值；Name + Addend给出被引用符号及显式加数。RELA将加数单独\n保存在条目中，本次每项24字节，29项共0x2b8字节。\n例如Offset=0x1b2、Info=0x0000001600000004表示引用第22号符号fadd，类型\n4即R_X86_64_PLT32，加数为-4；图10相应4字节为0。PLT32按PLT入口地址加\nAddend再减字段地址计算；目标在本可执行文件中可直接绑定时，链接器可把该调用\n解析为fadd入口。R_X86_64_PC32则按符号地址加Addend减字段地址计算。\n图3中0x146的init_gv1 - 8对应带立即数的movl：4字节位移之后还有4字节\n立即数，因此下一条RIP比位移字段地址多8；普通RIP相对mov/lea及call常见加\n数为-4。0x19、0x22、0x28等.bss + 0x3c实际访问count.0：对象偏移0x40减去\nRIP修正4，形成显式加数0x3c。",
+    "images": 1
+  },
+  {
+    "page": 16,
+    "text": "任务2 符号表\n2.8 各列的含义与绑定属性\n图12 main.o的完整31项符号表\nNum是符号序号；Value在可重定位文件中通常是所属节内偏移；Size是对象或函\n数占用字节数；Type区分OBJECT、FUNC、SECTION、FILE、NOTYPE；Bind表示\nLOCAL、GLOBAL、WEAK等链接绑定；Vis为可见性；Ndx为定义所在节索引或UND、ABS\n等特殊标记；Name通过st_name到.strtab取得。\n本例所有Vis均为DEFAULT。LOCAL只在当前目标文件的符号范围内参与匹配，\nstatic函数fsub和静态局部count.0属于此类；GLOBAL定义可用于解决其他文件的\n外部引用。FILE main.c用ABS标记文件信息，SECTION条目描述节，不能把它们当作\n普通变量。\nValue=0并不等于“未定义”：init_gv1的Ndx=3、Value=0，是.data起点的已\n定义对象；fcount位于.text偏移0。是否未定义必须看Ndx=UND。第0项是ELF规定\n的空符号条目，另有5个具名的UND引用在下一页逐一说明。",
+    "images": 1
+  },
+  {
+    "page": 17,
+    "text": "任务2 未定义符号与只读数据\n2.9 main.o中的全部具名UND符号\n图12中的fadd、check_gcc_condition、extern_int在sub.c中定义，编译\nmain.c时尚不能填入最终地址；printf由C库提供。__stack_chk_fail是GCC为\nfsub局部字符数组生成栈保护检查而引入的运行库引用，正常路径不会调用它。声明\n或使用一个外部名称不等于在本文件中定义该名称，UND在中间目标文件中是正常状\n态。\n2.10 .rodata与printf格式串的首地址\n图13 只读格式串与printf调用前的地址装入过程\n.rodata长0x45字节：偏移0x00处为fcount的格式串，0x20处为“display\ninit_gstr1 : %s ”，0x3a处为“sum = %d ”。这些字符串由编译器生成匿名只读\n常量。init_gstr1是可写数组，仍在.data；fsub的局部fmt数组由本次编译生成的\n立即数写入栈中，不能把所有C字符串内容都一概归为.rodata。\n0x186的lea取得init_gstr1地址，经RDX移到RSI；0x18d的lea取得格式串地\n址，经RAX移到RDI，随后EAX清零满足可变参数调用约定，再call printf。格式串\n重定位位于0x190，写为.rodata + 0x1c；因为下一条RIP在字段地址之后4字节，最\n终目标正是.rodata + 0x20，而不是+0x1c。",
+    "images": 1
+  },
+  {
+    "page": 18,
+    "text": "任务3 可执行目标文件解析\n3.1 链接顺序对函数与全局变量布局的影响\ngcc -g -D U8 main.c sub.c -o report_evidence/main_sub\ngcc -g -D U8 sub.c main.c -o report_evidence/sub_main\n图14 按地址排序的两种链接顺序及主要符号位置\nnm -n按地址排序；T/t表示.text中的全局/局部符号，D表示已初始化数据，\nB/b表示.bss中的全局/局部符号。main_sub先出现fcount、fsub、main，再出现\nfadd、check_gcc_condition；交换输入后，sub.c的两个函数排在main.c的函数之\n前。\nmain_sub中init_gv1=0x4010、extern_int=0x4050；sub_main中\nextern_int=0x4010、init_gv1=0x4018。链接器按输出节规则合并同类输入节，并考\n虑启动代码、输入次序和对齐，故不能把所有符号按源代码声明顺序简单串接。\nuninit_gv2在两者中都为0x4070，说明改变输入顺序并不要求每个地址都变化。\n两个count.0分别来自fcount和fadd，各是独立LOCAL对象，同名也不冲突；它\n们的相对位置随输入.bss合并顺序变化。两种程序运行结果相同，说明引用随布局正\n确重定位，程序语义不依赖这里的具体排列。",
+    "images": 1
+  },
+  {
+    "page": 19,
+    "text": "任务3 可执行符号表与地址含义\n3.2 从输入节内偏移到链接虚拟地址\n图15 main_sub的可执行符号表节选及已解决的跨文件定义\nmain.o中main的Value=0xf7、Ndx=1；main_sub中main的Value=0x12c0、\nNdx=14。该输入.text在输出中的起点为0x11c9，故0x11c9 + 0xf7 = 0x12c0。\ninit_gstr1则从.data偏移0x08变为链接地址0x4018。输出.text在0x10e0开始，\n还包含启动代码，不能把0x11c9误当成整个输出.text的起点。\nmain.o中未定义的fadd、check_gcc_condition、extern_int分别得到0x13ca、\n0x1422、0x4050的定义。printf仍是带GLIBC版本的UND，由运行时动态链接处理；\n所以动态可执行文件的符号表中仍可有UND。main_sub为PIE，运行地址还需在链接虚\n拟地址上加实际装载基址。\n3.3 定义、绑定、引用和重定位\n符号定义为名称提供存储对象或函数实现及所在节，如sub.c中int\nextern_int=5。符号引用是在代码或数据中使用该名称，如main中给extern_int赋\n值。符号绑定一方面由LOCAL/GLOBAL/WEAK限定匹配范围，另一方面由链接器把外部\n引用与选定定义关联起来；重定位再根据最终布局计算并改写地址字段。",
+    "images": 1
+  },
+  {
+    "page": 20,
+    "text": "任务3 main 的机器码在链接前后如何变化\n图16 同一段main机器码在main.o与main_sub中的对照\n链接前0x1b1处为e8 00 00 00 00，链接后0x137a处为e8 4b 00 00 00，反汇\n编目标明确为0x13ca <fadd>。令S为fadd地址，P为位移字段地址，A为加数，本次\n直接解析后有：\nS = 0x13ca P = 0x11c9 + 0x1b2 = 0x137b A = -4\nS + A - P = 0x13ca - 4 - 0x137b = 0x4b\n对init_gv1的读取也从0位移改为0x2c9d(%rip)，目标为0x4010。局部变量栈\n偏移、参数常数和算术指令保持不变；fsub的相对call仍为e8 80 fe ff ff，因为\n同一输入节内的调用点和目标一起平移。改变的是需要布局信息的字段，而不是把全\n部机器码重新生成。",
+    "images": 1
+  },
+  {
+    "page": 21,
+    "text": "任务3 生成可执行程序的完整过程\n3.4 预处理、编译、汇编、链接及装载\ngcc -E -D U8 main.c -o report_evidence/main.i\ngcc -S -fverbose-asm -D U8 main.c -o report_evidence/main.s\ngcc -c -g -D U8 main.c -o report_evidence/main.o\ngcc -c -g -D U8 sub.c -o report_evidence/sub.o\ngcc -g -D U8 main.c sub.c -o report_evidence/main_sub\n预处理展开#include、NUMBER和U8条件分支，生成.i；编译将C语言结构转换为\n汇编.s；汇编将指令编码为.o，同时产生节、符号表与重定位表。.o虽然含机器码，\n但仍缺少部分引用的最终地址，不可直接作为本实验的完整程序执行。\n链接器收集两个目标文件和必要的启动文件、运行库，选择符号定义，合并输入\n节，安排输出节与段的布局，应用可在此阶段完成的重定位，生成入口、程序头和动\n态链接信息。GCC驱动上述步骤，直接输入两个.c也会先编译成临时目标文件再链\n接。\n运行时内核依据程序头映射可执行文件，并按PT_INTERP启动动态装载器；装载\n器装入libc、处理动态重定位及符号解析，随后经启动代码调用main。此过程说明：\n编译期决定指令结构，链接期决定文件间关系，装载期补上与实际进程地址空间有关\n的信息。\n本次构建产物及验证\n文件 字节数 作用\nmain.o 8 080 可重定位目标，保留调试与重定位信息\nmain_sub / sub_main 各20 344 两种输入顺序的默认动态PIE\nmain_static 825 264 静态链接程序\nmain_lazy 20 456 显式-z lazy的对照程序\n图1用cmp核对四份完整标准输出，均相同；同时检查学号、自动变量、静态计\n数和sum。验证材料与新生成的目标文件在同一report_evidence目录，便于从观察结\n果追溯到对应构建。",
+    "images": 0
+  },
+  {
+    "page": 22,
+    "text": "任务4 静态链接与动态链接的比较\ngcc -static -g -D U8 main.c sub.c -o report_evidence/main_static\n图17 文件大小、ELF类型、解释器与动态依赖的实测比较\n比较项 main_sub main_static\n文件大小 20 344字节 825 264字节，约40.6倍\n本次ELF类型 DYN，PIE EXEC\nPT_INTERP ld-linux-x86-64.so.2 无\n动态依赖 NEEDED libc.so.6 无动态节与DT_NEEDED\n运行结果 sum = 20 与动态版本完整输出相同\n动态版本主要保存本程序代码及对共享库的引用，运行时装载libc；静态链接从\n库归档中取出所需代码并合入程序，因此文件明显增大。静态链接减少对本机同版本\n共享库的依赖，动态链接便于多个程序共享库代码及统一更新。类型差异是本次构建\n选项和工具链默认值共同造成的，不是所有静态或动态程序必须具备的固定类型。\n静态链接也不等于ELF中绝对没有任何重定位记录；库内部IFUNC等机制仍可能\n保留启动时处理的信息。本实验区分的关键证据是共享库依赖与动态解释器，而不是\n只凭文件后缀、大小或某一种重定位项下结论。",
+    "images": 1
+  },
+  {
+    "page": 23,
+    "text": "任务5 动态库函数 printf 的定位\n5.1 从PLT入口找到GOT槽\n图18 printf的JUMP_SLOT、动态依赖、PLT入口和实际装载库\nmain_sub在0x10c0处具有printf@plt。endbr64之后的0x10c4是jmp\n*0x2efe(%rip)，下一条地址0x10ca加位移0x2efe得到0x3fc8，正好对应\nR_X86_64_JUMP_SLOT重定位的Offset。PLT代码先通过这个GOT槽间接跳转，装载器\n按动态符号表和版本信息在libc中查找printf并写入真实函数地址。\nldd显示本次libc来自/usr/lib/x86_64-linux-gnu/libc.so.6，动态解释器为\n/lib64/ld-linux-x86-64.so.2。readelf -d同时显示BIND_NOW和FLAGS_1中的\nNOW、PIE，因此默认程序在进入main前已经进行立即绑定，不能预期第一次printf\n之后GOT才发生变化。\n5.2 GDB观察方法\nbinding.gdb先用start停在main入口，反汇编printf@plt；跳过endbr64后读\n取jmp的有符号32位位移，按“下一条RIP + 位移”计算槽地址，用x/gx读取8字\n节内容。然后break printf、continue、finish，再读取同一槽，并用info address\nprintf核对。调试只设置断点和读取状态，没有向GOT或程序变量写值。\ncd report_evidence\ngdb -q -batch -x binding.gdb ./main_sub\ncd ..\n# 延迟绑定对照（在实验5目录编译）\ngcc -g -D U8 -Wl,-z,lazy main.c sub.c -o report_evidence/main_lazy",
+    "images": 1
+  },
+  {
+    "page": 24,
+    "text": "任务5 默认程序的立即绑定验证\n图19 进入main时printf的GOT槽已经指向libc\n图19中GOT槽运行地址为0x555555557fc8，在首次printf调用前已保存\n0x7ffff7c64080，返回后仍为同一数值。断点命中/usr/lib/x86_64-linux-\ngnu/libc.so.6中的printf，info address给出的函数地址也为0x7ffff7c64080，与\n槽内内容一致。\n程序的第一次printf发生在check_gcc_condition中，用于显示学号，而不是\nmain中显示init_gstr1的那一行。因此必须在main入口、进入\ncheck_gcc_condition之前读取槽，才是真正的“首次调用前”观察。\n本次GDB下主程序装载基址为0x555555554000，加链接时槽偏移0x3fc8得到\n0x555555557fc8。运行地址受装载布局影响，换一次进程或调试设置可能变化，复现\n时应重新从PLT计算，不能把截图中的绝对地址写死。",
+    "images": 1
+  },
+  {
+    "page": 25,
+    "text": "任务5 延迟绑定对照与 PIC\n图20 显式启用延迟绑定后首次printf前后的GOT变化\n显式加入-Wl,-z,lazy后，printf槽位于运行地址0x555555558018。首次调用前\n槽值为0x555555555060，指向本程序的PLT解析路径；首次调用触发装载器查找并修\n补，返回后变为0x7ffff7c64080，此后可直接经GOT跳到libc实现。另用\nLD_BIND_NOW=1执行该版本时，首次调用前后均为libc地址，文本记录见\n14_gdb_lazy_forced_now.txt。\nPIC通过RIP相对寻址、PLT和GOT减少代码中与绝对装载地址相关的修改。同一\n共享库在不同进程中可以映射到不同虚拟地址，未被改写的只读代码页可映射到相同\n物理页；各进程的可写数据和需要修补的GOT按进程处理。共享的是相应代码页，不\n要求虚拟地址相同，也不是把各进程的全局变量混在一起。",
+    "images": 1
+  },
+  {
+    "page": 26,
+    "text": "四、体会\n1 从源程序到地址与字节的联系\n通过对照C定义、汇编指示、节内容和符号表，我能把一个变量的初值、空间、\n名称和引用区分开来。init_gv1的值在.data，名称在.strtab，类型与位置\n在.symtab，指令对它的访问则由.rela.text描述。只看其中一个节不能完整解释这个\n对象。\n静态局部count说明作用域和存储期是两件事；它虽然只在函数内使用，仍有独\n立的.bss存储，并在两次调用间保持数值。自动局部变量则由当前栈帧访问。今后阅\n读汇编时，应结合存储期、对象类型、节索引和寻址方式判断变量位置。\n2 用实际重定位计算验证链接原理\nfadd调用从0位移变成0x4b，使重定位从抽象概念变成可核算的字节修改。与此\n同时，fsub内部相对调用的字节不变，说明是否需要修补取决于引用关系和布局信\n息。对调链接顺序后，函数和数据地址变化而程序输出保持一致，验证了符号绑定与\n重定位共同维持跨文件引用。\n3 动态绑定应以本机证据为依据\n默认工具链已启用BIND_NOW，第一次printf前GOT就已填好。检查动态标志后，\n再用显式-z lazy对照观察首次调用前后的变化，才能把立即绑定与延迟绑定解释清\n楚。GDB中的函数地址、GOT内容与动态符号记录相互印证，比仅看到程序输出更能说\n明库函数定位过程。\n4 复现材料\n在实验5目录的WSL终端执行下列命令，可重建全部程序、重新保存节与符号信\n息，并运行三种绑定方式的GDB观察。report_evidence/screenshots保留20张实际\n终端截图及对应命令和ANSI输出，原始源程序与任务书保留在实验5目录。\nbash report_evidence/verify.sh\ncd report_evidence\ngdb -q -batch -x binding.gdb ./main_sub\ngdb -q -batch -x binding.gdb ./main_lazy\nLD_BIND_NOW=1 gdb -q -batch -x binding.gdb ./main_lazy",
+    "images": 0
+  }
+]

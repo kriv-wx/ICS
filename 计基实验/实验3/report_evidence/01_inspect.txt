@@ -1,0 +1,28 @@
+Temporary breakpoint 1 at 0x13b3: file bomb.c, line 80.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Temporary breakpoint 1, main (argc=1, argv=0x7fffffffe248) at bomb.c:80
+80	    if (argc == 1)   
+
+phase1 special[8]
+0x5555555581b0 <special+400>:	"Interest is the best teacher"
+
+phase3 format and jump table
+0x5555555563c0:	"%d %d"
+0x5555555563c8:	-2123	-2114	-2105	-2096
+0x5555555563d8:	-2087	-2078	-2069	-2060
+0x5555555563e8:	-2051	-2042
+
+phase5 table and target
+0x555555558330 <array.0>:	109 'm'	97 'a'	100 'd'	117 'u'	105 'i'	101 'e'	114 'r'	115 's'
+0x555555558338 <array.0+8>:	110 'n'	102 'f'	111 'o'	116 't'	118 'v'	98 'b'	121 'y'	108 'l'
+0x5555555563f0:	"bruins"
+
+linked nodes value and index
+0x555555558380 <node1>:	281	1
+0x555555558370 <node2>:	907	2
+0x555555558360 <node3>:	322	3
+0x555555558350 <node4>:	121	4
+0x555555558340 <node5>:	824	5
+0x555555558220 <node6>:	528	6

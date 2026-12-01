@@ -1,0 +1,557 @@
+[
+  {
+    "lab": 1,
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+    "source_sha256": "287122cd7c0f8eceb89e14b10a0ce2de1ec30eff1094ea1b10a9593606e448b4",
+    "output_sha256": "53a7a762f876e5a45b8c9fff4be3b3f770582fe63b100b6d92958d4b98072b83",
+    "changed_parts": [
+      "word/media/run_screenshot_1.png",
+      "word/media/run_screenshot_2.png",
+      "word/media/run_screenshot_3.png",
+      "word/media/run_screenshot_4.png"
+    ],
+    "figures": [
+      {
+        "member": "word/media/run_screenshot_1.png",
+        "name": "01_task1_pack_restore",
+        "pixels": [
+          1996,
+          1710
+        ],
+        "original_sha256": "adfe749185de6b6e8452e8bb607be67304d6f21ab94e6558e335d019aa4b227c",
+        "dark_sha256": "35b25f8a24a24b722b6ddf2b123e8400b960675b187b81ed82d91a6d67d8b5cc",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/run_screenshot_2.png",
+        "name": "02_message_gdb",
+        "pixels": [
+          1996,
+          1556
+        ],
+        "original_sha256": "aa39e5e44b762f1ed090c949453eddc40113908ad70c824dcb9ab9d84d201e88",
+        "dark_sha256": "216709d84daea024a5aee30cf2afb3d06f3ace12de1825b2f84e1142d7efc26f",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/run_screenshot_3.png",
+        "name": "03_float_encoding",
+        "pixels": [
+          1996,
+          792
+        ],
+        "original_sha256": "c3c95b2f91fc04012b40b58a6a6c241dec13c5c7f2b1b47ea60152c296ff1f12",
+        "dark_sha256": "64c138ac9c143ae6dbc0083e2db229df4159b93bef121fba6cf43ca472e4f76a",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/run_screenshot_4.png",
+        "name": "04_task2_tests",
+        "pixels": [
+          1996,
+          1098
+        ],
+        "original_sha256": "64eb2169f161e9385718ddcc3e13eef902cc7ee1bf71e74129c7d4b29b20328d",
+        "dark_sha256": "ed96d71097214ad85039281cb6ca3674de1abee9b28df03ebb2c47a062199ac8",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      }
+    ],
+    "all_other_zip_parts_byte_identical": true
+  },
+  {
+    "lab": 2,
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+    "source_sha256": "1a479d874dcae827beece259c3f50b904db9e12830f1d0c09f8f387ca827c073",
+    "output_sha256": "7c9559e26ffbffc1a82ea46393f58a7ff97557ac63b2ba7d1d5cfba3ffad544d",
+    "changed_parts": [
+      "word/media/experiment2_screenshot_1.png",
+      "word/media/experiment2_screenshot_2.png",
+      "word/media/experiment2_screenshot_3.png",
+      "word/media/experiment2_screenshot_4.png",
+      "word/media/experiment2_screenshot_5.png",
+      "word/media/experiment2_screenshot_6.png",
+      "word/media/experiment2_screenshot_7.png",
+      "word/media/experiment2_screenshot_8.png"
+    ],
+    "figures": [
+      {
+        "member": "word/media/experiment2_screenshot_1.png",
+        "name": "01_task1_before",
+        "pixels": [
+          2260,
+          1200
+        ],
+        "original_sha256": "d93bd8543cc924c6df3b585adca03c9fd4420a0f28ac8e0f9a25e05b3003d26a",
+        "dark_sha256": "ae3e139c16b2c374c27682675488dc731cbba2b51591c76c56dd0b055b9b80a1",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_2.png",
+        "name": "02_task1_after",
+        "pixels": [
+          2260,
+          996
+        ],
+        "original_sha256": "79a621deacde1b087b8b9c510c596dee98a4a954b2584e759ba8e56660029c1d",
+        "dark_sha256": "3ed7814fead5c0ed2e429f94674228fb8e47c13027feeedfb418a964a4bc0400",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_3.png",
+        "name": "03_task1_timing",
+        "pixels": [
+          2260,
+          740
+        ],
+        "original_sha256": "391231df5d11cebebff0e8f6e24d57e8e4a1455d81ce7cb875564ba9a18802a2",
+        "dark_sha256": "1a90592d7fcf72321b619fbfeb88de5f62f0faeaa5d3cc2c68737e2a7f28e34e",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_4.png",
+        "name": "04_task2_timing",
+        "pixels": [
+          2260,
+          944
+        ],
+        "original_sha256": "9fa323e597f09b0d1a29974a23fa19fd0b12a02d3256f1713fdc6f7b87d43a43",
+        "dark_sha256": "16864a331358c9885bbc0a5c33164970b0beb89b55816571427362400297f6db",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_5.png",
+        "name": "05_task3_optimizations",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "original_sha256": "de534260888751ff299631c8986f585828ba5c1f6fa19c50b62f2a798340157d",
+        "dark_sha256": "0985c63d4ab6f9b2cf2eaeded00477ffdd74af6a9386069ff23b58deec5c81eb",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_6.png",
+        "name": "07_average_validation",
+        "pixels": [
+          2260,
+          588
+        ],
+        "original_sha256": "9bf17685a83831d6df8f7111c64fa6e7badfafce4528b31e1e555cea2c521250",
+        "dark_sha256": "fa27849ad38e8cf5e300b831e1e1167f3e7a76a659760804f7e1f66a8c8a57d6",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_7.png",
+        "name": "06_task4_algorithms",
+        "pixels": [
+          2260,
+          1250
+        ],
+        "original_sha256": "0c69a74d0e0e30a739f7f0b97d89823ab3d76d05e5c4ad79f32037f2c35ce210",
+        "dark_sha256": "c6079a958d3703c269f76578d681afc3d46ec065f3b7448ca4dde850d02e0051",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment2_screenshot_8.png",
+        "name": "08_sort_validation",
+        "pixels": [
+          2260,
+          1200
+        ],
+        "original_sha256": "89d6b50c82d4c8ca6c0ed5f2879a80566799f94d9d60db02a1115e58e6a3c674",
+        "dark_sha256": "64a2f2e955526415893801f06472f95541cc7c5bdef6940b519c8f393aabaaaf",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      }
+    ],
+    "all_other_zip_parts_byte_identical": true
+  },
+  {
+    "lab": 3,
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+    "source_sha256": "4d5791373df1a0020be462464686e8edd88d3ea59970f423eee80b0ab548a669",
+    "output_sha256": "461aaf71f92d82fd8f9bf4abe3214653ca1bd5060b5e7f56b1ecac27009b622d",
+    "changed_parts": [
+      "word/media/experiment3_screenshot_1.png",
+      "word/media/experiment3_screenshot_2.png",
+      "word/media/experiment3_screenshot_3.png",
+      "word/media/experiment3_screenshot_4.png",
+      "word/media/experiment3_screenshot_5.png",
+      "word/media/experiment3_screenshot_6.png",
+      "word/media/experiment3_screenshot_7.png"
+    ],
+    "figures": [
+      {
+        "member": "word/media/experiment3_screenshot_1.png",
+        "name": "01_phase1_strings",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "original_sha256": "8ec0addc2ad467bc48ea98db58d2d41afd25b311cc3b6c14b57bee49f9fad28e",
+        "dark_sha256": "8cf42ce604a0d715b1fb09ca9545287c3ec95ab078810d8160d3dfd17e0dd80c",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_2.png",
+        "name": "02_phase2_loop",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "original_sha256": "e01bef2c42f7743d82650434bf2c9e4bb0de8f474f7b4cac67cc958a317a2f03",
+        "dark_sha256": "5062bed704f42ea592898b7395cd1f292a5b93a32675be6705bf472281fe820b",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_3.png",
+        "name": "03_phase3_switch",
+        "pixels": [
+          2260,
+          1148
+        ],
+        "original_sha256": "7253d278257265c3e1cdd10c4083f374b03d88c15f6855faa996dbbf92408ca3",
+        "dark_sha256": "04868fd7a8f290cedca8535af27442b0185614ef6e92bcc71fa6ea6450973e99",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_4.png",
+        "name": "04_phase4_recursion",
+        "pixels": [
+          2260,
+          944
+        ],
+        "original_sha256": "3541c219e9fdc6fd4d396461f12d34abc4c005189db3f3e8bbcc24b0eb2a86dc",
+        "dark_sha256": "e859301533b16787631a11cc15a57a9122c8003fda35ada95e14d33eabb1cb24",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_5.png",
+        "name": "05_phase5_array",
+        "pixels": [
+          2260,
+          996
+        ],
+        "original_sha256": "0d6c2ecb2bd7b1de4171165846bad45ae3d43c335deeb28dc9e39f42e655d316",
+        "dark_sha256": "3369ccbe980181c3981c98eab8204151951ca401dd567f86c7c6bb05362e0f77",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_6.png",
+        "name": "06_phase6_list",
+        "pixels": [
+          2260,
+          1454
+        ],
+        "original_sha256": "767ee94c438557ddc944a8afd26b6194089d212ec223b5e5216276dd5d83e0eb",
+        "dark_sha256": "8d4ef640747f5f12c2e0df136c3c95c5aa4e2d3cbc1ed3d21ec297b2451d3b56",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/experiment3_screenshot_7.png",
+        "name": "07_all_passed",
+        "pixels": [
+          2260,
+          1710
+        ],
+        "original_sha256": "e5eb12791b7f00600f149eebe08794c108cd1f6a7458f48e2a77ef7c7b9911bb",
+        "dark_sha256": "e2f56b22e07dda3eb0385d3e85aac2782b72a1eb81d2c1cfb59a9f682129e612",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      }
+    ],
+    "all_other_zip_parts_byte_identical": true
+  },
+  {
+    "lab": 5,
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab5\\实验5_ELF文件与程序链接_实验报告书.docx",
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\实验5_ELF文件与程序链接_实验报告书.docx",
+    "source_sha256": "dca263774a9d39085e86faef3b465c2c92da3f893243a2f5777d60a47a9e3d36",
+    "output_sha256": "ea7634f893bf5ee998a1de330e23111b47c5fa31c9c09210c7c6ca69a021c7a7",
+    "changed_parts": [
+      "word/media/lab5_runtime_01.png",
+      "word/media/lab5_runtime_02.png",
+      "word/media/lab5_runtime_03.png",
+      "word/media/lab5_runtime_04.png",
+      "word/media/lab5_runtime_05.png",
+      "word/media/lab5_runtime_06.png",
+      "word/media/lab5_runtime_07.png",
+      "word/media/lab5_runtime_08.png",
+      "word/media/lab5_runtime_09.png",
+      "word/media/lab5_runtime_10.png",
+      "word/media/lab5_runtime_11.png",
+      "word/media/lab5_runtime_12.png",
+      "word/media/lab5_runtime_13.png",
+      "word/media/lab5_runtime_14.png",
+      "word/media/lab5_runtime_15.png",
+      "word/media/lab5_runtime_16.png",
+      "word/media/lab5_runtime_17.png",
+      "word/media/lab5_runtime_18.png",
+      "word/media/lab5_runtime_19.png",
+      "word/media/lab5_runtime_20.png"
+    ],
+    "figures": [
+      {
+        "member": "word/media/lab5_runtime_01.png",
+        "name": "01_run",
+        "pixels": [
+          2260,
+          996
+        ],
+        "original_sha256": "cdf8ad3381ad74a96aacfd6ae37704daf5e93e2e08701ea9e68846d137f0dffa",
+        "dark_sha256": "3b1b61ece5f2a4d367636606b1eba7cbc9e92790172c6b897b7bf7735489051d",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_02.png",
+        "name": "02_globals_assembly",
+        "pixels": [
+          2260,
+          1914
+        ],
+        "original_sha256": "9b30232a2faf7ba9599419b17a6838a0d913eba1681b1e2837d548544cd8ef33",
+        "dark_sha256": "52c31602f08333cb64e4cafbe5cac9cbb6a574ee413e611d5f2668c3ef4d4e3e",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_03.png",
+        "name": "03_nops_locals",
+        "pixels": [
+          2260,
+          2066
+        ],
+        "original_sha256": "8afcccfa586e04ce69f534ceecc7b08a143a15c5fd7aa8f65d003fd79feee377",
+        "dark_sha256": "aa75a05872400e3d22ca1c1dce099d412729d60fff02f1b9739d58f0e68b3b3b",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_04.png",
+        "name": "04_function_calls",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "original_sha256": "7cd65f111bce77ace2b2f87e65c32f2e58c640c5543f0c0a625befabdc8b2c91",
+        "dark_sha256": "731dd1231ea6aa5651b38f96a8b5c041a17877701eb3d4a670e180e2d0b75705",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_05.png",
+        "name": "19_elf_header",
+        "pixels": [
+          2260,
+          1302
+        ],
+        "original_sha256": "4905d7df0fb5464af1a4f5a4d16e0b9eb19353a9fa593471e5bd0fd2ca7e2a5c",
+        "dark_sha256": "1c4a18b2748d7428c7d615b7e6d1f4a63597d36dad60fde5a8e26d19353274d8",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_06.png",
+        "name": "05_sections",
+        "pixels": [
+          2260,
+          2118
+        ],
+        "original_sha256": "38d84f86b1fe480a3d6730dc2eaef51a3e24da0da1620d66e876220bbe6b8668",
+        "dark_sha256": "6ccfccabbe94cf69783c90e0eb3f753ae8174a7f2c437755b8d297541e653175",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_07.png",
+        "name": "06_data_bss",
+        "pixels": [
+          2260,
+          1352
+        ],
+        "original_sha256": "64992ae247d5b10e70c936ac0f885f941d508561ddc8a206c5828cc65e87e509",
+        "dark_sha256": "d8ac6be725a1b85c347e705c0e94d8dbf41074263607a11636915e072abe9910",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_08.png",
+        "name": "07_pointer_relocations",
+        "pixels": [
+          2260,
+          1352
+        ],
+        "original_sha256": "eae40be2842ae412582256466b149d4a383679923050c9ef2479ac8c3c052e02",
+        "dark_sha256": "a41f5e067934ff0e37244b0cd423889ed82eda0e9206185e902617389c18ab6e",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_09.png",
+        "name": "08_string_table",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "original_sha256": "94926c32d20dacf899762d5b81895681680b11d2c85c6e23535cf856894bdce5",
+        "dark_sha256": "8eff9cd589e8a329399f06f4b9c3e8d455bd496c80ba0eb28ca0fb1bfd8d7e04",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_10.png",
+        "name": "09_text_bytes",
+        "pixels": [
+          2260,
+          1862
+        ],
+        "original_sha256": "9ac21f866094fe761320d0dfb2018ad3800365416a570cbf76609567a560621b",
+        "dark_sha256": "1b74ecae328b1429bff727517f23e880cf278135f1920b2f3e3b00ea6b2e0839",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_11.png",
+        "name": "10_text_relocations",
+        "pixels": [
+          2260,
+          1964
+        ],
+        "original_sha256": "3f77b7e88a7a574d22e02e128a09cb0e898e52f148e35ef3b8939cd8d7123d26",
+        "dark_sha256": "b57c590c3b1e3c316fc78293dd085531504a4b373f48efa563f034c0ecc3b662",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_12.png",
+        "name": "11_symbols",
+        "pixels": [
+          2260,
+          2016
+        ],
+        "original_sha256": "ef31f51f9e38e69c30828788996fe15343e839585970d3fb420b3ff861b79279",
+        "dark_sha256": "b761856114d31a71e00cfe70b7ee6b91376210b95a1190399ecd1e5da5ed7718",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_13.png",
+        "name": "12_rodata_printf",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "original_sha256": "0151c0a02138f0affc00283f1df44176979d1fbc69cb63dcfaf9f74db095f293",
+        "dark_sha256": "c703f6a846e25a3882ac04770cad9eed9fb3b736bfd25141a63ea9ee7d45d136",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_14.png",
+        "name": "13_link_order",
+        "pixels": [
+          2260,
+          1454
+        ],
+        "original_sha256": "f946e3219c4329501ae001e2ebe9e192a6d5b4df9bb1c2b020e53c80ee332dac",
+        "dark_sha256": "c1f22b2cd356997e1398ca7cc1ce02e9de73b6676cd014d6478b054656ed4eaf",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_15.png",
+        "name": "20_exec_symbols",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "original_sha256": "cea5b521f2b7437d0441e96c9746f56af812b1ddc2779736b7ab48897dfe6a26",
+        "dark_sha256": "60e5ff5cec51d16e531c3caeaf9c01c13174bf7f8bd596b1f3b1f0826ecb0e66",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_16.png",
+        "name": "14_before_after_link",
+        "pixels": [
+          2260,
+          2220
+        ],
+        "original_sha256": "e81e05a1c17694a78d5ac093d6b0938b7827c713288916615cc7e4d9485110c6",
+        "dark_sha256": "4b3ea8acc02e9b93f0625e56e883dcc91f3d6709659d6a02501bfb1cd263ae87",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_17.png",
+        "name": "15_static_dynamic",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "original_sha256": "6d154b8b1cae533ef107c93d912a9293762d175463d50f76b4521dea6883528a",
+        "dark_sha256": "fb763b7d3cab056c9d73e8e3c3119f947a77945afd749aa3e72009cb01a47ec4",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_18.png",
+        "name": "16_printf_dynamic",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "original_sha256": "b8aac7b30fa36fb66325414a9b9f214c29750df6536dd2bf8b7dfd1fb58d7e68",
+        "dark_sha256": "510547b5fff88f295c9a381ea7f2de893ab3e33d0f5e59547f9dd979c7d8b4cc",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_19.png",
+        "name": "17_printf_now",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "original_sha256": "369c0e2bd6e167dd7f3b2649939e2a64906cc86174b29e1c6d02bab97d90cc17",
+        "dark_sha256": "626c40dfa19254e21940f64da23ae333e9480460dc1bfa03314dee7830c98d23",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      },
+      {
+        "member": "word/media/lab5_runtime_20.png",
+        "name": "18_printf_lazy",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "original_sha256": "9c8993c3493d11750194cd02f32582744db920db4dede28af2b3254c7e59fea1",
+        "dark_sha256": "30401f341e2d5dadfdf004c3901dc5e06e91989cc8a2834fa9583ef9896f9b27",
+        "same_glyphs_and_positions": true,
+        "ansi_unchanged": true
+      }
+    ],
+    "all_other_zip_parts_byte_identical": true
+  }
+]

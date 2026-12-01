@@ -1,0 +1,37 @@
+objdump -dr --start-address=0x10d --stop-address=0x15a main.o
+[?2004l
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+000000000000010d <main+0x16>:
+ 10d:	e8 00 00 00 00       	call   112 <main+0x1b>
+			10e: R_X86_64_PLT32	check_gcc_condition-0x4
+ 112:	e8 00 00 00 00       	call   117 <main+0x20>
+			113: R_X86_64_PLT32	fcount-0x4
+ 117:	e8 00 00 00 00       	call   11c <main+0x25>
+			118: R_X86_64_PLT32	fcount-0x4
+ 11c:	90                   	nop
+ 11d:	90                   	nop
+ 11e:	90                   	nop
+ 11f:	90                   	nop
+ 120:	90                   	nop
+ 121:	90                   	nop
+ 122:	90                   	nop
+ 123:	90                   	nop
+ 124:	c7 45 f4 0f 00 00 00 	movl   $0xf,-0xc(%rbp)
+ 12b:	c7 45 f8 11 00 00 00 	movl   $0x11,-0x8(%rbp)
+ 132:	c7 45 fc 00 00 00 00 	movl   $0x0,-0x4(%rbp)
+ 139:	8b 55 f4             	mov    -0xc(%rbp),%edx
+ 13c:	8b 45 f8             	mov    -0x8(%rbp),%eax
+ 13f:	01 d0                	add    %edx,%eax
+ 141:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 144:	c7 05 00 00 00 00 14 	movl   $0x14,0x0(%rip)        # 14e <main+0x57>
+ 14b:	00 00 00 
+			146: R_X86_64_PC32	init_gv1-0x8
+ 14e:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 154 <main+0x5d>
+			150: R_X86_64_PC32	init_gv1-0x4
+ 154:	89 05 00 00 00 00    	mov    %eax,0x0(%rip)        # 15a <main+0x63>
+			156: R_X86_64_PC32	uninit_gv2-0x4
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

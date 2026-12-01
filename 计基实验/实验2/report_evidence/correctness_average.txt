@@ -1,0 +1,6 @@
+sizeof=38 scores_offset=20 average_offset=36
+PASS: 4 implementations x 7 sizes x 3 datasets, full records and guards checked
+negative sum=-1: base result=0 (C truncation=0)
+negative sum=-1: register result=-1 (C truncation=0)
+negative sum=-1: unroll result=-1 (C truncation=0)
+negative sum=-1: SSE result=-1 (C truncation=0)

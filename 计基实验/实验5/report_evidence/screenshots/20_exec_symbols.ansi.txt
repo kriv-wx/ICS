@@ -1,0 +1,25 @@
+readelf -sW main_sub | sed -n '/Symbol table.*symtab/,$p' | awk 'NR<=2 || $8 ~ /^(main$|fcount$|fsub$|fadd$|check_gcc_condition$|init_|uninit_|extern_int$|gv$|count[.]0$|printf@)/'
+[?2004lSymbol table '.symtab' contains 60 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+    12: 00000000000040b0     4 OBJECT  LOCAL  DEFAULT   26 count.0
+    13: 0000000000001211   175 FUNC    LOCAL  DEFAULT   14 fsub
+    15: 00000000000040b4     4 OBJECT  LOCAL  DEFAULT   26 count.0
+    22: 00000000000040a0     8 OBJECT  GLOBAL DEFAULT   26 uninit_gp2
+    26: 0000000000004018    12 OBJECT  GLOBAL DEFAULT   25 init_gstr1
+    29: 00000000000013ca    88 FUNC    GLOBAL DEFAULT   14 fadd
+    30: 00000000000011c9    72 FUNC    GLOBAL DEFAULT   14 fcount
+    34: 0000000000004040     8 OBJECT  GLOBAL DEFAULT   25 init_gp2
+    35: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND printf@GLIBC_2.2.5
+    37: 0000000000004090    12 OBJECT  GLOBAL DEFAULT   26 uninit_garr2
+    38: 00000000000040a8     8 OBJECT  GLOBAL DEFAULT   26 uninit_gfp2
+    39: 0000000000001422   225 FUNC    GLOBAL DEFAULT   14 check_gcc_condition
+    43: 0000000000004010     4 OBJECT  GLOBAL DEFAULT   25 init_gv1
+    44: 0000000000004080    16 OBJECT  GLOBAL DEFAULT   26 uninit_gstr2
+    47: 0000000000004048     8 OBJECT  GLOBAL DEFAULT   25 init_gfp1
+    49: 00000000000012c0   266 FUNC    GLOBAL DEFAULT   14 main
+    50: 0000000000004070     4 OBJECT  GLOBAL DEFAULT   26 uninit_gv2
+    51: 0000000000004034     4 OBJECT  GLOBAL DEFAULT   25 gv
+    52: 0000000000004038     8 OBJECT  GLOBAL DEFAULT   25 init_gp1
+    53: 0000000000004028    12 OBJECT  GLOBAL DEFAULT   25 init_garr1
+    54: 0000000000004050     4 OBJECT  GLOBAL DEFAULT   25 extern_int
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

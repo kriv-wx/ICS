@@ -1,0 +1,30 @@
+./task1 | sed -n '1,28p'
+[?2004l========== 压缩前 old_s ==========
+name = huangwx  age = 19, score = 28, remark = very good
+name = zhang    age = 22, score = 96, remark = Do a good job
+name = wangwu   age = 23, score = 64, remark = just so so
+name = lisi     age = 19, score = 32.25, remark = be careful
+name = nl234    age = 25, score = 1234.5, remark = this is a test
+压缩前的长度：sizeof(old_s) = 1080 字节（每条 216 字节，含 2 字节对齐填充）
+
+========== 压缩结果 ==========
+pack_student_bytebybyte 压缩前 2 人，返回 50 字节
+pack_student_whole      压缩后 3 人，返回 73 字节
+压缩后的长度：total_len = 123 字节
+比 sizeof(old_s) 少 957 字节
+
+紧凑存放时每条记录占的字节数（姓名+1 + 2 + 4 + 备注+1）：
+  [0] huangwx  very good        8 + 2 + 4 + 10 = 24 字节
+  [1] zhang    Do a good job    6 + 2 + 4 + 14 = 26 字节
+  [2] wangwu   just so so       7 + 2 + 4 + 11 = 24 字节
+  [3] lisi     be careful       5 + 2 + 4 + 11 = 22 字节
+  [4] nl234    this is a test   6 + 2 + 4 + 15 = 27 字节
+
+========== 解压后 new_s ==========
+解压人数：5
+name = huangwx  age = 19, score = 28, remark = very good
+name = zhang    age = 22, score = 96, remark = Do a good job
+name = wangwu   age = 23, score = 64, remark = just so so
+name = lisi     age = 19, score = 32.25, remark = be careful
+name = nl234    age = 25, score = 1234.5, remark = this is a test
+[?2004hhwx@LAPTOP-OKVRH2BT:report_work$ 

@@ -1,0 +1,129 @@
+
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <fcount>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   %rbp
+   5:	48 89 e5             	mov    %rsp,%rbp
+   8:	48 83 ec 10          	sub    $0x10,%rsp
+   c:	c7 45 fc 00 00 00 00 	movl   $0x0,-0x4(%rbp)
+  13:	83 45 fc 01          	addl   $0x1,-0x4(%rbp)
+  17:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 1d <fcount+0x1d>	19: R_X86_64_PC32	.bss+0x3c
+  1d:	83 c0 01             	add    $0x1,%eax
+  20:	89 05 00 00 00 00    	mov    %eax,0x0(%rip)        # 26 <fcount+0x26>	22: R_X86_64_PC32	.bss+0x3c
+  26:	8b 15 00 00 00 00    	mov    0x0(%rip),%edx        # 2c <fcount+0x2c>	28: R_X86_64_PC32	.bss+0x3c
+  2c:	8b 45 fc             	mov    -0x4(%rbp),%eax
+  2f:	48 8d 0d 00 00 00 00 	lea    0x0(%rip),%rcx        # 36 <fcount+0x36>	32: R_X86_64_PC32	.rodata-0x4
+  36:	89 c6                	mov    %eax,%esi
+  38:	48 89 cf             	mov    %rcx,%rdi
+  3b:	b8 00 00 00 00       	mov    $0x0,%eax
+  40:	e8 00 00 00 00       	call   45 <fcount+0x45>	41: R_X86_64_PLT32	printf-0x4
+  45:	90                   	nop
+  46:	c9                   	leave
+  47:	c3                   	ret
+
+0000000000000048 <fsub>:
+  48:	f3 0f 1e fa          	endbr64
+  4c:	55                   	push   %rbp
+  4d:	48 89 e5             	mov    %rsp,%rbp
+  50:	48 83 ec 50          	sub    $0x50,%rsp
+  54:	89 7d bc             	mov    %edi,-0x44(%rbp)
+  57:	89 75 b8             	mov    %esi,-0x48(%rbp)
+  5a:	64 48 8b 04 25 28 00 00 00 	mov    %fs:0x28,%rax
+  63:	48 89 45 f8          	mov    %rax,-0x8(%rbp)
+  67:	31 c0                	xor    %eax,%eax
+  69:	48 b8 73 74 61 74 69 63 20 66 	movabs $0x6620636974617473,%rax
+  73:	48 ba 73 75 62 20 3a 20 75 6e 	movabs $0x6e75203a20627573,%rdx
+  7d:	48 89 45 d0          	mov    %rax,-0x30(%rbp)
+  81:	48 89 55 d8          	mov    %rdx,-0x28(%rbp)
+  85:	48 b8 69 6e 69 74 5f 67 76 32 	movabs $0x3276675f74696e69,%rax
+  8f:	48 ba 20 3d 20 25 64 20 0a 00 	movabs $0xa206425203d20,%rdx
+  99:	48 89 45 e0          	mov    %rax,-0x20(%rbp)
+  9d:	48 89 55 e8          	mov    %rdx,-0x18(%rbp)
+  a1:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # a8 <fsub+0x60>	a4: R_X86_64_PC32	uninit_gv2-0x4
+  a8:	48 89 05 00 00 00 00 	mov    %rax,0x0(%rip)        # af <fsub+0x67>	ab: R_X86_64_PC32	uninit_gp2-0x4
+  af:	48 8b 05 00 00 00 00 	mov    0x0(%rip),%rax        # b6 <fsub+0x6e>	b2: R_X86_64_PC32	uninit_gp2-0x4
+  b6:	c7 00 0c 00 00 00    	movl   $0xc,(%rax)
+  bc:	8b 15 00 00 00 00    	mov    0x0(%rip),%edx        # c2 <fsub+0x7a>	be: R_X86_64_PC32	uninit_gv2-0x4
+  c2:	48 8d 45 d0          	lea    -0x30(%rbp),%rax
+  c6:	89 d6                	mov    %edx,%esi
+  c8:	48 89 c7             	mov    %rax,%rdi
+  cb:	b8 00 00 00 00       	mov    $0x0,%eax
+  d0:	e8 00 00 00 00       	call   d5 <fsub+0x8d>	d1: R_X86_64_PLT32	printf-0x4
+  d5:	8b 45 bc             	mov    -0x44(%rbp),%eax
+  d8:	2b 45 b8             	sub    -0x48(%rbp),%eax
+  db:	89 45 cc             	mov    %eax,-0x34(%rbp)
+  de:	8b 45 cc             	mov    -0x34(%rbp),%eax
+  e1:	48 8b 55 f8          	mov    -0x8(%rbp),%rdx
+  e5:	64 48 2b 14 25 28 00 00 00 	sub    %fs:0x28,%rdx
+  ee:	74 05                	je     f5 <fsub+0xad>
+  f0:	e8 00 00 00 00       	call   f5 <fsub+0xad>	f1: R_X86_64_PLT32	__stack_chk_fail-0x4
+  f5:	c9                   	leave
+  f6:	c3                   	ret
+
+00000000000000f7 <main>:
+  f7:	f3 0f 1e fa          	endbr64
+  fb:	55                   	push   %rbp
+  fc:	48 89 e5             	mov    %rsp,%rbp
+  ff:	48 83 ec 10          	sub    $0x10,%rsp
+ 103:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # 10a <main+0x13>	106: R_X86_64_PC32	init_gstr1-0x4
+ 10a:	48 89 c7             	mov    %rax,%rdi
+ 10d:	e8 00 00 00 00       	call   112 <main+0x1b>	10e: R_X86_64_PLT32	check_gcc_condition-0x4
+ 112:	e8 00 00 00 00       	call   117 <main+0x20>	113: R_X86_64_PLT32	fcount-0x4
+ 117:	e8 00 00 00 00       	call   11c <main+0x25>	118: R_X86_64_PLT32	fcount-0x4
+ 11c:	90                   	nop
+ 11d:	90                   	nop
+ 11e:	90                   	nop
+ 11f:	90                   	nop
+ 120:	90                   	nop
+ 121:	90                   	nop
+ 122:	90                   	nop
+ 123:	90                   	nop
+ 124:	c7 45 f4 0f 00 00 00 	movl   $0xf,-0xc(%rbp)
+ 12b:	c7 45 f8 11 00 00 00 	movl   $0x11,-0x8(%rbp)
+ 132:	c7 45 fc 00 00 00 00 	movl   $0x0,-0x4(%rbp)
+ 139:	8b 55 f4             	mov    -0xc(%rbp),%edx
+ 13c:	8b 45 f8             	mov    -0x8(%rbp),%eax
+ 13f:	01 d0                	add    %edx,%eax
+ 141:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 144:	c7 05 00 00 00 00 14 00 00 00 	movl   $0x14,0x0(%rip)        # 14e <main+0x57>	146: R_X86_64_PC32	init_gv1-0x8
+ 14e:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 154 <main+0x5d>	150: R_X86_64_PC32	init_gv1-0x4
+ 154:	89 05 00 00 00 00    	mov    %eax,0x0(%rip)        # 15a <main+0x63>	156: R_X86_64_PC32	uninit_gv2-0x4
+ 15a:	48 b8 48 75 61 6e 67 57 65 69 	movabs $0x696557676e617548,%rax
+ 164:	48 89 05 00 00 00 00 	mov    %rax,0x0(%rip)        # 16b <main+0x74>	167: R_X86_64_PC32	uninit_gstr2-0x4
+ 16b:	48 b8 65 69 78 69 61 6e 67 00 	movabs $0x676e6169786965,%rax
+ 175:	48 89 05 00 00 00 00 	mov    %rax,0x0(%rip)        # 17c <main+0x85>	178: R_X86_64_PC32	uninit_gstr2+0x2
+ 17c:	c7 05 00 00 00 00 15 00 00 00 	movl   $0x15,0x0(%rip)        # 186 <main+0x8f>	17e: R_X86_64_PC32	extern_int-0x8
+ 186:	48 8d 15 00 00 00 00 	lea    0x0(%rip),%rdx        # 18d <main+0x96>	189: R_X86_64_PC32	init_gstr1-0x4
+ 18d:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # 194 <main+0x9d>	190: R_X86_64_PC32	.rodata+0x1c
+ 194:	48 89 d6             	mov    %rdx,%rsi
+ 197:	48 89 c7             	mov    %rax,%rdi
+ 19a:	b8 00 00 00 00       	mov    $0x0,%eax
+ 19f:	e8 00 00 00 00       	call   1a4 <main+0xad>	1a0: R_X86_64_PLT32	printf-0x4
+ 1a4:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 1aa <main+0xb3>	1a6: R_X86_64_PC32	init_gv1-0x4
+ 1aa:	8b 55 f4             	mov    -0xc(%rbp),%edx
+ 1ad:	89 d6                	mov    %edx,%esi
+ 1af:	89 c7                	mov    %eax,%edi
+ 1b1:	e8 00 00 00 00       	call   1b6 <main+0xbf>	1b2: R_X86_64_PLT32	fadd-0x4
+ 1b6:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 1b9:	be 1e 00 00 00       	mov    $0x1e,%esi
+ 1be:	bf 32 00 00 00       	mov    $0x32,%edi
+ 1c3:	e8 80 fe ff ff       	call   48 <fsub>
+ 1c8:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 1cb:	48 8b 05 00 00 00 00 	mov    0x0(%rip),%rax        # 1d2 <main+0xdb>	1ce: R_X86_64_PC32	init_gfp1-0x4
+ 1d2:	be 1e 00 00 00       	mov    $0x1e,%esi
+ 1d7:	bf 32 00 00 00       	mov    $0x32,%edi
+ 1dc:	ff d0                	call   *%rax
+ 1de:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 1e1:	8b 45 fc             	mov    -0x4(%rbp),%eax
+ 1e4:	48 8d 15 00 00 00 00 	lea    0x0(%rip),%rdx        # 1eb <main+0xf4>	1e7: R_X86_64_PC32	.rodata+0x36
+ 1eb:	89 c6                	mov    %eax,%esi
+ 1ed:	48 89 d7             	mov    %rdx,%rdi
+ 1f0:	b8 00 00 00 00       	mov    $0x0,%eax
+ 1f5:	e8 00 00 00 00       	call   1fa <main+0x103>	1f6: R_X86_64_PLT32	printf-0x4
+ 1fa:	b8 00 00 00 00       	mov    $0x0,%eax
+ 1ff:	c9                   	leave
+ 200:	c3                   	ret

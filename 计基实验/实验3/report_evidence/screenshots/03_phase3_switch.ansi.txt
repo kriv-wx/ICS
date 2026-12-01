@@ -1,0 +1,19 @@
+gdb -q -batch -x p3.gdb ./bomb_U8 | tee p3_gdb.txt
+[?2004lBreakpoint 1 at 0x1b7a
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+phase_3: format and parsed inputs
+0x5555555563c0:	"%d %d"
+0x7fffffffe0a8:	8	100
+relative jump-table entries
+0x5555555563c8:	-2123	-2114	-2105	-2096
+0x5555555563d8:	-2087	-2078	-2069	-2060
+0x5555555563e8:	-2051	-2042
+selected relative offset
+$1 = -2051
+computed case target
+   0x555555555bc5 <phase_3+231>:	movl   $0x64,-0x10(%rbp)
+   0x555555555bcc <phase_3+238>:	jmp    0x555555555bdc <phase_3+254>
+[Inferior 1 (process 500) exited normally]
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

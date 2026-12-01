@@ -1,0 +1,44 @@
+Breakpoint 1 at 0x1a07
+Breakpoint 2 at 0x1a4a
+Breakpoint 3 at 0x1b7a
+Breakpoint 4 at 0x1cf1
+Breakpoint 5 at 0x1db2
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+[phase1] actual compared strings
+0x555555558510 <input_strings+80>:	"Interest is the best teacher"
+0x5555555581b0 <special+400>:	"Interest is the best teacher"
+
+[phase2] six parsed integers
+0x7fffffffe0b0:	8	2	10	12
+0x7fffffffe0c0:	22	34
+
+[phase3] jump-table target for index8
+   0x555555555bc5 <phase_3+231>:	movl   $0x64,-0x10(%rbp)
+
+[phase4] func4 return code
+$1 = 7
+
+[phase5] transformed string and comparison result
+0x7fffffffe0c1:	"bruins"
+$2 = 0
+Input your Student ID : 
+welcome  U202514828 
+You have 3 bombs to defuse! 
+Gate 1 :  input a string that meets the requirements. 
+Phase 1 passed! 
+Gate 2 :  input six intergers that meets the requirements. 
+Phase 2 passed! 
+Gate 3 :  input 2 intergers. 
+Phase 3 passed! 
+Congratulations! You've finished the experiment. No need to crack the later levels.
+
+Gate 4 :  input 2 intergers and a string. 
+Phase 4 passed! 
+Gate 5 :  input  a string. 
+Phase 5 passed! 
+Gate 6 :  input 6 intergers. 
+Phase 6 passed! 
+Congratulations! You have passed all the tests! 
+[Inferior 1 (process 508) exited normally]

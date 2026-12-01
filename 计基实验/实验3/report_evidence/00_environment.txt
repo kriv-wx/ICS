@@ -1,0 +1,9 @@
+Linux LAPTOP-OKVRH2BT 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1
+bomb_U8: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=b20bdbf3126883e8994cbc0a8a90c53b53739811, for GNU/Linux 3.2.0, with debug_info, not stripped
+2858e7af43aefd57c1311bc3c72d5c065a6cf4573b8e5e3e24401f1ca7cbcd60  ../实验3二进制炸弹破解_202610/phases.o
+c31f018f0b89eebefca1a703ed0518876bb101909faf2ceac20d04e47677cd29  ../实验3二进制炸弹破解_202610/bomb
+c31f018f0b89eebefca1a703ed0518876bb101909faf2ceac20d04e47677cd29  bomb_U8

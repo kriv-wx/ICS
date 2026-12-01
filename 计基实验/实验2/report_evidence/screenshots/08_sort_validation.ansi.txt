@@ -1,0 +1,20 @@
+./check_sort | tee correctness_sort.txt
+[?2004lPASS: bubble n=4096 dataset=0, descending and full record multiset
+PASS: bubble_flag n=4096 dataset=0, descending and full record multiset
+PASS: select n=4096 dataset=0, descending and full record multiset
+PASS: qsort_struct n=4096 dataset=0, descending and full record multiset
+PASS: qsort_ptr n=4096 dataset=0, descending and full record multiset
+PASS: count n=4096 dataset=0, descending and full record multiset
+PASS: bubble n=4096 dataset=1, descending and full record multiset
+PASS: bubble_flag n=4096 dataset=1, descending and full record multiset
+PASS: select n=4096 dataset=1, descending and full record multiset
+PASS: qsort_struct n=4096 dataset=1, descending and full record multiset
+PASS: qsort_ptr n=4096 dataset=1, descending and full record multiset
+PASS: count n=4096 dataset=1, descending and full record multiset
+PASS: bubble n=4096 dataset=2, descending and full record multiset
+PASS: bubble_flag n=4096 dataset=2, descending and full record multiset
+PASS: select n=4096 dataset=2, descending and full record multiset
+PASS: qsort_struct n=4096 dataset=2, descending and full record multiset
+PASS: qsort_ptr n=4096 dataset=2, descending and full record multiset
+PASS: count n=4096 dataset=2, descending and full record multiset
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

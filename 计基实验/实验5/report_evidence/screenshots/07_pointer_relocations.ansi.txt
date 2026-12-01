@@ -1,0 +1,22 @@
+readelf -x .data.rel.local -x .data.rel main.o
+[?2004l
+Hex dump of section '.data.rel.local':
+ NOTE: This section has relocations against it, but these have NOT been applied to this dump.
+  0x00000000 00000000 00000000 00000000 00000000 ................
+
+
+Hex dump of section '.data.rel':
+ NOTE: This section has relocations against it, but these have NOT been applied to this dump.
+  0x00000000 00000000 00000000                   ........
+
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ readelf -rW main.o | sed -n '/Relocation section.*rela.data.rel.local/,/Relocation section.*rela.debug_info/p' | head -n -1
+[?2004lRelocation section '.rela.data.rel.local' at offset 0x11d8 contains 2 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000000000  0000000c00000001 R_X86_64_64            0000000000000000 init_gv1 + 0
+0000000000000008  0000000d00000001 R_X86_64_64            0000000000000000 uninit_gv2 + 0
+
+Relocation section '.rela.data.rel' at offset 0x1208 contains 1 entry:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000000000  0000001600000001 R_X86_64_64            0000000000000000 fadd + 0
+
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

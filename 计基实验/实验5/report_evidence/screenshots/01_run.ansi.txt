@@ -1,0 +1,15 @@
+./main_sub
+[?2004lstudent id : U202514828 
+auto x = 1 , static count =1
+auto x = 1 , static count =2
+display init_gstr1 : U202514828 
+enter into fadd count = 1
+static fsub : uninit_gv2 = 12 
+enter into fadd count = 2
+sum = 20 
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ printf 'exit_code=%d\n' $?
+[?2004lexit_code=0
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ cmp 01_run.txt 02_run_reverse.txt && cmp 01_run.txt 03_run_static.txt && cmp 01_run.txt 03_run_lazy.txt && cat 16_validation.txt
+[?2004lPASS: four executable outputs match; x/count/fadd/sum checks passed
+PASS: default, lazy and LD_BIND_NOW GDB observations saved
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

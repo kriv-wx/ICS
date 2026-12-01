@@ -1,0 +1,18 @@
+gdb -q -batch -x p2.gdb ./bomb_U8 | tee p2_gdb.txt
+[?2004lBreakpoint 1 at 0x1a4a
+Breakpoint 2 at 0x1ab4
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+phase_2: parsed six integers
+0x7fffffffe0a0:	8	2	10	12
+0x7fffffffe0b0:	22	34
+initial values from student ID
+$1 = 8
+$2 = 2
+loop i=2: actual=10, previous_sum=10
+loop i=3: actual=12, previous_sum=12
+loop i=4: actual=22, previous_sum=22
+loop i=5: actual=34, previous_sum=34
+[Inferior 1 (process 485) exited normally]
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

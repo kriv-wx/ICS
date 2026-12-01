@@ -1,0 +1,33 @@
+readelf -x .text main.o | tail -n 11
+[?2004l  0x00000170 69616e67 00488905 00000000 c7050000 iang.H..........
+  0x00000180 00001500 0000488d 15000000 00488d05 ......H......H..
+  0x00000190 00000000 4889d648 89c7b800 000000e8 ....H..H........
+  0x000001a0 00000000 8b050000 00008b55 f489d689 ...........U....
+  0x000001b0 c7e80000 00008945 fcbe1e00 0000bf32 .......E.......2
+  0x000001c0 000000e8 80feffff 8945fc48 8b050000 .........E.H....
+  0x000001d0 0000be1e 000000bf 32000000 ffd08945 ........2......E
+  0x000001e0 fc8b45fc 488d1500 00000089 c64889d7 ..E.H........H..
+  0x000001f0 b8000000 00e80000 0000b800 000000c9 ................
+  0x00000200 c3                                  .
+
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o
+[?2004l
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000000001a4 <main+0xad>:
+ 1a4:	8b 05 00 00 00 00    	mov    0x0(%rip),%eax        # 1aa <main+0xb3>
+			1a6: R_X86_64_PC32	init_gv1-0x4
+ 1aa:	8b 55 f4             	mov    -0xc(%rbp),%edx
+ 1ad:	89 d6                	mov    %edx,%esi
+ 1af:	89 c7                	mov    %eax,%edi
+ 1b1:	e8 00 00 00 00       	call   1b6 <main+0xbf>
+			1b2: R_X86_64_PLT32	fadd-0x4
+ 1b6:	89 45 fc             	mov    %eax,-0x4(%rbp)
+ 1b9:	be 1e 00 00 00       	mov    $0x1e,%esi
+ 1be:	bf 32 00 00 00       	mov    $0x32,%edi
+ 1c3:	e8 80 fe ff ff       	call   48 <fsub>
+ 1c8:	89 45 fc             	mov    %eax,-0x4(%rbp)
+[?2004hhwx@LAPTOP-OKVRH2BT:report_evidence$ 

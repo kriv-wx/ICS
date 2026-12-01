@@ -1,0 +1,999 @@
+[
+  {
+    "lab": 1,
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+    "backup": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\originals\\lab1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+    "source_sha256": "287122cd7c0f8eceb89e14b10a0ce2de1ec30eff1094ea1b10a9593606e448b4",
+    "capture_script": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\capture_terminal.cjs",
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+    "figures": [
+      {
+        "name": "01_task1_pack_restore",
+        "commands": [
+          "./task1 | sed -n '1,28p'"
+        ],
+        "width": 996,
+        "height": 815,
+        "usedRows": 31,
+        "cols": 88,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\01_task1_pack_restore.png",
+        "lab": 1,
+        "member": "word/media/run_screenshot_1.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\01_task1_pack_restore.png",
+        "source_sha256": "adfe749185de6b6e8452e8bb607be67304d6f21ab94e6558e335d019aa4b227c",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\01_task1_pack_restore.ansi.txt",
+        "ansi_sha256": "bf7c305481692d4f0c149b72d6b2cf3d7914a6890dbb06f7ac17deeda011c48e",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_work$ ",
+        "pixels": [
+          1996,
+          1710
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\01_task1_pack_restore.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\01_task1_pack_restore.png"
+      },
+      {
+        "name": "02_message_gdb",
+        "commands": [
+          "./task1 | sed -n '30,33p'",
+          "gdb -q -batch -ex \"set inferior-tty /dev/null\" -x debug_check.gdb ./task1"
+        ],
+        "width": 996,
+        "height": 738,
+        "usedRows": 28,
+        "cols": 88,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\02_message_gdb.png",
+        "lab": 1,
+        "member": "word/media/run_screenshot_2.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\02_message_gdb.png",
+        "source_sha256": "aa39e5e44b762f1ed090c949453eddc40113908ad70c824dcb9ab9d84d201e88",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\02_message_gdb.ansi.txt",
+        "ansi_sha256": "fd17821fe297bd69fc0561f13c2b0fe76c237a14b70c9d465500f5f4ea3f5d97",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_work$ ",
+        "pixels": [
+          1996,
+          1556
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\02_message_gdb.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\02_message_gdb.png"
+      },
+      {
+        "name": "03_float_encoding",
+        "commands": [
+          "./task1 | sed -n '35,44p'"
+        ],
+        "width": 996,
+        "height": 356,
+        "usedRows": 13,
+        "cols": 88,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\03_float_encoding.png",
+        "lab": 1,
+        "member": "word/media/run_screenshot_3.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\03_float_encoding.png",
+        "source_sha256": "c3c95b2f91fc04012b40b58a6a6c241dec13c5c7f2b1b47ea60152c296ff1f12",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\03_float_encoding.ansi.txt",
+        "ansi_sha256": "a4b73fab571718a3beadf0f976ab432135be6962464f8d2ee7074fcb57219786",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_work$ ",
+        "pixels": [
+          1996,
+          792
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\03_float_encoding.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\03_float_encoding.png"
+      },
+      {
+        "name": "04_task2_tests",
+        "commands": [
+          "./task2"
+        ],
+        "width": 996,
+        "height": 509,
+        "usedRows": 19,
+        "cols": 88,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\04_task2_tests.png",
+        "lab": 1,
+        "member": "word/media/run_screenshot_4.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\04_task2_tests.png",
+        "source_sha256": "64eb2169f161e9385718ddcc3e13eef902cc7ee1bf71e74129c7d4b29b20328d",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\04_task2_tests.ansi.txt",
+        "ansi_sha256": "3cd16df07a6b74da3674858dd621443e0ab3891c40e8d52138146614170418fd",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_work$ ",
+        "pixels": [
+          1996,
+          1098
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\04_task2_tests.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab1\\04_task2_tests.png"
+      }
+    ]
+  },
+  {
+    "lab": 2,
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+    "backup": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\originals\\lab2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+    "source_sha256": "1a479d874dcae827beece259c3f50b904db9e12830f1d0c09f8f387ca827c073",
+    "capture_script": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\capture_terminal.cjs",
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab2\\实验2_汇编和C的混合编程及优化_实验报告书.docx",
+    "figures": [
+      {
+        "name": "01_task1_before",
+        "commands": [
+          "./task1_release | sed -n '1,18p'"
+        ],
+        "width": 1128,
+        "height": 560,
+        "usedRows": 21,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\01_task1_before.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_1.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\01_task1_before.png",
+        "source_sha256": "d93bd8543cc924c6df3b585adca03c9fd4420a0f28ac8e0f9a25e05b3003d26a",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\01_task1_before.ansi.txt",
+        "ansi_sha256": "f42c1488bc8fcc0d1326bd5d7b26abf3d106096f9c39f8324c869ed88ec6193d",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1200
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\01_task1_before.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\01_task1_before.png"
+      },
+      {
+        "name": "02_task1_after",
+        "commands": [
+          "./task1_release | sed -n '20,33p'"
+        ],
+        "width": 1128,
+        "height": 458,
+        "usedRows": 17,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\02_task1_after.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_2.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\02_task1_after.png",
+        "source_sha256": "79a621deacde1b087b8b9c510c596dee98a4a954b2584e759ba8e56660029c1d",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\02_task1_after.ansi.txt",
+        "ansi_sha256": "6cc94be07f468958638e60b100ac3d5d5274e96a41e20b31c07915ea0a0722f9",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          996
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\02_task1_after.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\02_task1_after.png"
+      },
+      {
+        "name": "03_task1_timing",
+        "commands": [
+          "./task1_debug | tee task1_debug.txt | sed -n '35,38p'",
+          "./task1_release | tee task1_release.txt | sed -n '35,38p'"
+        ],
+        "width": 1128,
+        "height": 330,
+        "usedRows": 12,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\03_task1_timing.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_3.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\03_task1_timing.png",
+        "source_sha256": "391231df5d11cebebff0e8f6e24d57e8e4a1455d81ce7cb875564ba9a18802a2",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\03_task1_timing.ansi.txt",
+        "ansi_sha256": "a59162eb5c11b114098140fb66eef510969ad700562f3ecc3d7d5438c6eee867",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          740
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\03_task1_timing.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\03_task1_timing.png"
+      },
+      {
+        "name": "04_task2_timing",
+        "commands": [
+          "./task2_debug | tee task2_debug.txt | sed -n '4,5p;37,40p'",
+          "./task2_release | tee task2_release.txt | sed -n '4,5p;37,40p'"
+        ],
+        "width": 1128,
+        "height": 432,
+        "usedRows": 16,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\04_task2_timing.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_4.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\04_task2_timing.png",
+        "source_sha256": "9fa323e597f09b0d1a29974a23fa19fd0b12a02d3256f1713fdc6f7b87d43a43",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\04_task2_timing.ansi.txt",
+        "ansi_sha256": "0a54da1d2ebeb46ed010440b6757ad4892e59b0a910c3d8e06e2ab288db51c7c",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          944
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\04_task2_timing.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\04_task2_timing.png"
+      },
+      {
+        "name": "05_task3_optimizations",
+        "commands": [
+          "./task3_release | tee task3_release.txt | sed -n '1,2p;15,28p'"
+        ],
+        "width": 1128,
+        "height": 509,
+        "usedRows": 19,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\05_task3_optimizations.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_5.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\05_task3_optimizations.png",
+        "source_sha256": "de534260888751ff299631c8986f585828ba5c1f6fa19c50b62f2a798340157d",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\05_task3_optimizations.ansi.txt",
+        "ansi_sha256": "ac27ebc8f7b0379833bc057710ffcaa950e93f7c5d667e884b19fc5839f95450",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\05_task3_optimizations.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\05_task3_optimizations.png"
+      },
+      {
+        "name": "07_average_validation",
+        "commands": [
+          "./check_average | tee correctness_average.txt"
+        ],
+        "width": 1128,
+        "height": 254,
+        "usedRows": 9,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\07_average_validation.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_6.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\07_average_validation.png",
+        "source_sha256": "9bf17685a83831d6df8f7111c64fa6e7badfafce4528b31e1e555cea2c521250",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\07_average_validation.ansi.txt",
+        "ansi_sha256": "e4133674b488b2a3a7fb79005c29f78ddbdf79a89247d3b9df0139fca9f069d7",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          588
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\07_average_validation.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\07_average_validation.png"
+      },
+      {
+        "name": "06_task4_algorithms",
+        "commands": [
+          "./task4_release | tee task4_release.txt | sed -n '1,3p;36,51p'"
+        ],
+        "width": 1128,
+        "height": 585,
+        "usedRows": 22,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\06_task4_algorithms.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_7.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\06_task4_algorithms.png",
+        "source_sha256": "0c69a74d0e0e30a739f7f0b97d89823ab3d76d05e5c4ad79f32037f2c35ce210",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\06_task4_algorithms.ansi.txt",
+        "ansi_sha256": "da9454066930e487bec5dfb5eb408901217aaed81352fca25637c0407e554666",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1250
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\06_task4_algorithms.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\06_task4_algorithms.png"
+      },
+      {
+        "name": "08_sort_validation",
+        "commands": [
+          "./check_sort | tee correctness_sort.txt"
+        ],
+        "width": 1128,
+        "height": 560,
+        "usedRows": 21,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\08_sort_validation.png",
+        "lab": 2,
+        "member": "word/media/experiment2_screenshot_8.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\08_sort_validation.png",
+        "source_sha256": "89d6b50c82d4c8ca6c0ed5f2879a80566799f94d9d60db02a1115e58e6a3c674",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验2\\report_evidence\\screenshots\\08_sort_validation.ansi.txt",
+        "ansi_sha256": "cd2ca24a5d89a4e6bd6f2f748e51644186c764c25638fac7cf9e430f9aa88d0a",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1200
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\08_sort_validation.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab2\\08_sort_validation.png"
+      }
+    ]
+  },
+  {
+    "lab": 3,
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+    "backup": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\originals\\lab3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+    "source_sha256": "4d5791373df1a0020be462464686e8edd88d3ea59970f423eee80b0ab548a669",
+    "capture_script": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\capture_terminal.cjs",
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab3\\实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+    "figures": [
+      {
+        "name": "01_phase1_strings",
+        "commands": [
+          "gdb -q -batch -x p1.gdb ./bomb_U8 | tee p1_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 509,
+        "usedRows": 19,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\01_phase1_strings.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_1.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\01_phase1_strings.png",
+        "source_sha256": "8ec0addc2ad467bc48ea98db58d2d41afd25b311cc3b6c14b57bee49f9fad28e",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\01_phase1_strings.ansi.txt",
+        "ansi_sha256": "92cef1e2f09ded2cd7542e09796c2355f09dc758c93d675a1a1c0ed7eab2f675",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\01_phase1_strings.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\01_phase1_strings.png"
+      },
+      {
+        "name": "02_phase2_loop",
+        "commands": [
+          "gdb -q -batch -x p2.gdb ./bomb_U8 | tee p2_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 509,
+        "usedRows": 19,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\02_phase2_loop.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_2.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\02_phase2_loop.png",
+        "source_sha256": "e01bef2c42f7743d82650434bf2c9e4bb0de8f474f7b4cac67cc958a317a2f03",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\02_phase2_loop.ansi.txt",
+        "ansi_sha256": "3b99542d9cd1076b210d2f979f7f8f67290a7c88292470b64bf6aa4103c77555",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\02_phase2_loop.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\02_phase2_loop.png"
+      },
+      {
+        "name": "03_phase3_switch",
+        "commands": [
+          "gdb -q -batch -x p3.gdb ./bomb_U8 | tee p3_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 534,
+        "usedRows": 20,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\03_phase3_switch.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_3.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\03_phase3_switch.png",
+        "source_sha256": "7253d278257265c3e1cdd10c4083f374b03d88c15f6855faa996dbbf92408ca3",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\03_phase3_switch.ansi.txt",
+        "ansi_sha256": "079f9f42c7a98aadfc20099bf12f90f2e997bdef1a61aca6b9c3827c92c14ba6",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1148
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\03_phase3_switch.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\03_phase3_switch.png"
+      },
+      {
+        "name": "04_phase4_recursion",
+        "commands": [
+          "gdb -q -batch -x p4.gdb ./bomb_U8 | tee p4_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 432,
+        "usedRows": 16,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\04_phase4_recursion.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_4.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\04_phase4_recursion.png",
+        "source_sha256": "3541c219e9fdc6fd4d396461f12d34abc4c005189db3f3e8bbcc24b0eb2a86dc",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\04_phase4_recursion.ansi.txt",
+        "ansi_sha256": "297b8cd3bd19a3d5b1de6849face663be673d6d40585ca9cf5505f16132d7ddb",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          944
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\04_phase4_recursion.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\04_phase4_recursion.png"
+      },
+      {
+        "name": "05_phase5_array",
+        "commands": [
+          "gdb -q -batch -x p5.gdb ./bomb_U8 | tee p5_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 458,
+        "usedRows": 17,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\05_phase5_array.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_5.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\05_phase5_array.png",
+        "source_sha256": "0d6c2ecb2bd7b1de4171165846bad45ae3d43c335deeb28dc9e39f42e655d316",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\05_phase5_array.ansi.txt",
+        "ansi_sha256": "41f222c38bcad0f6ef33711c8fc88cb4b6f2b42f8c53a1f2017aea2590dc987a",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          996
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\05_phase5_array.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\05_phase5_array.png"
+      },
+      {
+        "name": "06_phase6_list",
+        "commands": [
+          "gdb -q -batch -x p6.gdb ./bomb_U8 | tee p6_gdb.txt"
+        ],
+        "width": 1128,
+        "height": 687,
+        "usedRows": 26,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\06_phase6_list.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_6.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\06_phase6_list.png",
+        "source_sha256": "767ee94c438557ddc944a8afd26b6194089d212ec223b5e5216276dd5d83e0eb",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\06_phase6_list.ansi.txt",
+        "ansi_sha256": "2f5c7bf3795d51bab65d54845edc7d9a86e60f8cd3b440608421a02037e39989",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1454
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\06_phase6_list.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\06_phase6_list.png"
+      },
+      {
+        "name": "07_all_passed",
+        "commands": [
+          "cat answers_all.txt",
+          "./bomb_U8 answers_all.txt",
+          "printf 'exit_code=%d\\n' $?"
+        ],
+        "width": 1128,
+        "height": 815,
+        "usedRows": 31,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\07_all_passed.png",
+        "lab": 3,
+        "member": "word/media/experiment3_screenshot_7.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\07_all_passed.png",
+        "source_sha256": "e5eb12791b7f00600f149eebe08794c108cd1f6a7458f48e2a77ef7c7b9911bb",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验3\\report_evidence\\screenshots\\07_all_passed.ansi.txt",
+        "ansi_sha256": "f4b9b19a7a3222beee0fc68a7c66d7755d523add7a5ca7ebdddbdcddef05d3c0",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1710
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\07_all_passed.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab3\\07_all_passed.png"
+      }
+    ]
+  },
+  {
+    "lab": 5,
+    "target": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\实验5_ELF文件与程序链接_实验报告书.docx",
+    "backup": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\originals\\lab5\\实验5_ELF文件与程序链接_实验报告书.docx",
+    "source_sha256": "dca263774a9d39085e86faef3b465c2c92da3f893243a2f5777d60a47a9e3d36",
+    "capture_script": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\capture_terminal.cjs",
+    "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\revised\\lab5\\实验5_ELF文件与程序链接_实验报告书.docx",
+    "figures": [
+      {
+        "name": "01_run",
+        "commands": [
+          "./main_sub",
+          "printf 'exit_code=%d\\n' $?",
+          "cmp 01_run.txt 02_run_reverse.txt && cmp 01_run.txt 03_run_static.txt && cmp 01_run.txt 03_run_lazy.txt && cat 16_validation.txt"
+        ],
+        "width": 1128,
+        "height": 458,
+        "usedRows": 17,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\01_run.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_01.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\01_run.png",
+        "source_sha256": "cdf8ad3381ad74a96aacfd6ae37704daf5e93e2e08701ea9e68846d137f0dffa",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\01_run.ansi.txt",
+        "ansi_sha256": "096c0bc3628a99e8afc90571b1ac0e4fde56ec9d93e6c92d4927871bdf54209c",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          996
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\01_run.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\01_run.png"
+      },
+      {
+        "name": "02_globals_assembly",
+        "commands": [
+          "sed -n '8,39p' main.s"
+        ],
+        "width": 1128,
+        "height": 917,
+        "usedRows": 35,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\02_globals_assembly.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_02.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\02_globals_assembly.png",
+        "source_sha256": "9b30232a2faf7ba9599419b17a6838a0d913eba1681b1e2837d548544cd8ef33",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\02_globals_assembly.ansi.txt",
+        "ansi_sha256": "5b8dffeea549fe66eb2fdf98f10fe5bed275731393d5338db20ed8b740de42f1",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1914
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\02_globals_assembly.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\02_globals_assembly.png"
+      },
+      {
+        "name": "03_nops_locals",
+        "commands": [
+          "objdump -dr --start-address=0x10d --stop-address=0x15a main.o"
+        ],
+        "width": 1128,
+        "height": 993,
+        "usedRows": 38,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\03_nops_locals.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_03.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\03_nops_locals.png",
+        "source_sha256": "8afcccfa586e04ce69f534ceecc7b08a143a15c5fd7aa8f65d003fd79feee377",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\03_nops_locals.ansi.txt",
+        "ansi_sha256": "e44cbf563435e25356fe763e580c735a68b5c29f0a0750a192226a8adc3c13a7",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          2066
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\03_nops_locals.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\03_nops_locals.png"
+      },
+      {
+        "name": "04_function_calls",
+        "commands": [
+          "objdump -dr --start-address=0x1a4 --stop-address=0x1e1 main.o"
+        ],
+        "width": 1128,
+        "height": 738,
+        "usedRows": 28,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\04_function_calls.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_04.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\04_function_calls.png",
+        "source_sha256": "7cd65f111bce77ace2b2f87e65c32f2e58c640c5543f0c0a625befabdc8b2c91",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\04_function_calls.ansi.txt",
+        "ansi_sha256": "187e403add2c9577df5dc1559dcbb4726402d46e6582a6eaf8299e6f9fd432f1",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\04_function_calls.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\04_function_calls.png"
+      },
+      {
+        "name": "19_elf_header",
+        "commands": [
+          "readelf -h main.o"
+        ],
+        "width": 1128,
+        "height": 611,
+        "usedRows": 23,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\19_elf_header.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_05.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\19_elf_header.png",
+        "source_sha256": "4905d7df0fb5464af1a4f5a4d16e0b9eb19353a9fa593471e5bd0fd2ca7e2a5c",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\19_elf_header.ansi.txt",
+        "ansi_sha256": "db4f0cdbd9196199afd576de53965c79f89e542291b6c805450ad7a8c80bec39",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1302
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\19_elf_header.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\19_elf_header.png"
+      },
+      {
+        "name": "05_sections",
+        "commands": [
+          "readelf -SW main.o"
+        ],
+        "width": 1128,
+        "height": 1019,
+        "usedRows": 39,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\05_sections.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_06.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\05_sections.png",
+        "source_sha256": "38d84f86b1fe480a3d6730dc2eaef51a3e24da0da1620d66e876220bbe6b8668",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\05_sections.ansi.txt",
+        "ansi_sha256": "23298de80f8344d8d5c185552027f21c74592f828e6ef4e41cb2b3cb80e43524",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          2118
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\05_sections.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\05_sections.png"
+      },
+      {
+        "name": "06_data_bss",
+        "commands": [
+          "readelf -x .data main.o",
+          "readelf -sW main.o | awk 'NR==3 || $7==3 || $7==4'",
+          "readelf -x .bss main.o"
+        ],
+        "width": 1128,
+        "height": 636,
+        "usedRows": 24,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\06_data_bss.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_07.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\06_data_bss.png",
+        "source_sha256": "64992ae247d5b10e70c936ac0f885f941d508561ddc8a206c5828cc65e87e509",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\06_data_bss.ansi.txt",
+        "ansi_sha256": "397a09e8423e43b841c004dd2ebf4dcb6f048518fe7f403aaa2069354099db3c",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1352
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\06_data_bss.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\06_data_bss.png"
+      },
+      {
+        "name": "07_pointer_relocations",
+        "commands": [
+          "readelf -x .data.rel.local -x .data.rel main.o",
+          "readelf -rW main.o | sed -n '/Relocation section.*rela.data.rel.local/,/Relocation section.*rela.debug_info/p' | head -n -1"
+        ],
+        "width": 1128,
+        "height": 636,
+        "usedRows": 24,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\07_pointer_relocations.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_08.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\07_pointer_relocations.png",
+        "source_sha256": "eae40be2842ae412582256466b149d4a383679923050c9ef2479ac8c3c052e02",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\07_pointer_relocations.ansi.txt",
+        "ansi_sha256": "a69d88d651ff8bad0eb357b5928943330f854a9512aa5790a8b6553a066e5a43",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1352
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\07_pointer_relocations.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\07_pointer_relocations.png"
+      },
+      {
+        "name": "08_string_table",
+        "commands": [
+          "readelf -p .strtab main.o"
+        ],
+        "width": 1128,
+        "height": 713,
+        "usedRows": 27,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\08_string_table.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_09.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\08_string_table.png",
+        "source_sha256": "94926c32d20dacf899762d5b81895681680b11d2c85c6e23535cf856894bdce5",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\08_string_table.ansi.txt",
+        "ansi_sha256": "2d180a188c6a65e44e4cf2483d4f22397eda4ad166abac292644080d3568e400",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\08_string_table.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\08_string_table.png"
+      },
+      {
+        "name": "09_text_bytes",
+        "commands": [
+          "readelf -x .text main.o | tail -n 11",
+          "objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o"
+        ],
+        "width": 1128,
+        "height": 891,
+        "usedRows": 34,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\09_text_bytes.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_10.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\09_text_bytes.png",
+        "source_sha256": "9ac21f866094fe761320d0dfb2018ad3800365416a570cbf76609567a560621b",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\09_text_bytes.ansi.txt",
+        "ansi_sha256": "e937217686b66a9d7e7e274580a76fc91848ad0e82808f5ef725bce36ad5f777",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1862
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\09_text_bytes.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\09_text_bytes.png"
+      },
+      {
+        "name": "10_text_relocations",
+        "commands": [
+          "readelf -rW main.o | sed -n '/Relocation section.*rela.text/,/Relocation section.*rela.data.rel.local/p' | head -n -1"
+        ],
+        "width": 1128,
+        "height": 942,
+        "usedRows": 36,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\10_text_relocations.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_11.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\10_text_relocations.png",
+        "source_sha256": "3f77b7e88a7a574d22e02e128a09cb0e898e52f148e35ef3b8939cd8d7123d26",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\10_text_relocations.ansi.txt",
+        "ansi_sha256": "cb668c9a5a1435d08c411b9e281b4b14758468db47e8e25a8f30df564a841d7a",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1964
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\10_text_relocations.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\10_text_relocations.png"
+      },
+      {
+        "name": "11_symbols",
+        "commands": [
+          "readelf -sW main.o"
+        ],
+        "width": 1128,
+        "height": 968,
+        "usedRows": 37,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\11_symbols.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_12.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\11_symbols.png",
+        "source_sha256": "ef31f51f9e38e69c30828788996fe15343e839585970d3fb420b3ff861b79279",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\11_symbols.ansi.txt",
+        "ansi_sha256": "0a50a21e0a3b89d765196d6ca9b0d10bcc686c3774e800a82e9f9d6547c10366",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          2016
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\11_symbols.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\11_symbols.png"
+      },
+      {
+        "name": "12_rodata_printf",
+        "commands": [
+          "readelf -x .rodata main.o",
+          "objdump -dr --start-address=0x186 --stop-address=0x1a4 main.o"
+        ],
+        "width": 1128,
+        "height": 738,
+        "usedRows": 28,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\12_rodata_printf.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_13.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\12_rodata_printf.png",
+        "source_sha256": "0151c0a02138f0affc00283f1df44176979d1fbc69cb63dcfaf9f74db095f293",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\12_rodata_printf.ansi.txt",
+        "ansi_sha256": "2b67e9ecc374274b7029fc3bf624756bc98ffef9a1d1ff3b66482f4c6a73c3c7",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\12_rodata_printf.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\12_rodata_printf.png"
+      },
+      {
+        "name": "13_link_order",
+        "commands": [
+          "nm -n main_sub | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\\.0)$'",
+          "nm -n sub_main | grep -E ' (fcount|fsub|main|fadd|check_gcc_condition|init_gv1|extern_int|uninit_gv2|count\\.0)$'"
+        ],
+        "width": 1128,
+        "height": 687,
+        "usedRows": 26,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\13_link_order.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_14.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\13_link_order.png",
+        "source_sha256": "f946e3219c4329501ae001e2ebe9e192a6d5b4df9bb1c2b020e53c80ee332dac",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\13_link_order.ansi.txt",
+        "ansi_sha256": "3ee400f0e7c49b04b8bb803b33a181e67ce99cffe9d3ab483cf149d3e37837f1",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1454
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\13_link_order.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\13_link_order.png"
+      },
+      {
+        "name": "20_exec_symbols",
+        "commands": [
+          "readelf -sW main_sub | sed -n '/Symbol table.*symtab/,$p' | awk 'NR<=2 || $8 ~ /^(main$|fcount$|fsub$|fadd$|check_gcc_condition$|init_|uninit_|extern_int$|gv$|count[.]0$|printf@)/'"
+        ],
+        "width": 1128,
+        "height": 738,
+        "usedRows": 28,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\20_exec_symbols.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_15.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\20_exec_symbols.png",
+        "source_sha256": "cea5b521f2b7437d0441e96c9746f56af812b1ddc2779736b7ab48897dfe6a26",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\20_exec_symbols.ansi.txt",
+        "ansi_sha256": "f728871fa786bfd8b81c1eb7d76b9e5d9e716d7b09f07c65b0356d47ba22caf3",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1556
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\20_exec_symbols.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\20_exec_symbols.png"
+      },
+      {
+        "name": "14_before_after_link",
+        "commands": [
+          "objdump -dr --start-address=0x1a4 --stop-address=0x1cb main.o",
+          "objdump -d --start-address=0x136d --stop-address=0x1394 main_sub"
+        ],
+        "width": 1128,
+        "height": 1070,
+        "usedRows": 41,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\14_before_after_link.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_16.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\14_before_after_link.png",
+        "source_sha256": "e81e05a1c17694a78d5ac093d6b0938b7827c713288916615cc7e4d9485110c6",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\14_before_after_link.ansi.txt",
+        "ansi_sha256": "3f2d356fbf0dba540616750a3e37e8ce5e2848fe7b47fdd0d028249260d0927d",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          2220
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\14_before_after_link.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\14_before_after_link.png"
+      },
+      {
+        "name": "15_static_dynamic",
+        "commands": [
+          "stat -c '%n: %s bytes' main_sub main_static",
+          "readelf -h main_sub main_static | grep -E 'File:|Type:'",
+          "readelf -l main_sub main_static | grep -E 'File:|INTERP|DYNAMIC|interpreter'",
+          "readelf -d main_sub main_static | grep -E 'File:|NEEDED|BIND_NOW|FLAGS_1|no dynamic'",
+          "cmp 01_run.txt 03_run_static.txt && echo STATIC_OUTPUT_MATCHES"
+        ],
+        "width": 1128,
+        "height": 713,
+        "usedRows": 27,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\15_static_dynamic.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_17.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\15_static_dynamic.png",
+        "source_sha256": "6d154b8b1cae533ef107c93d912a9293762d175463d50f76b4521dea6883528a",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\15_static_dynamic.ansi.txt",
+        "ansi_sha256": "35796c559d73aa2ee32c5dd241647d1713178955a7d92ed39379cb7af9e7d24d",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\15_static_dynamic.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\15_static_dynamic.png"
+      },
+      {
+        "name": "16_printf_dynamic",
+        "commands": [
+          "readelf -rW main_sub | grep -E 'Offset|printf'",
+          "readelf -d main_sub | grep -E 'NEEDED|BIND_NOW|FLAGS_1'",
+          "objdump -d -j .plt.sec main_sub | sed -n '/<printf@plt>/,+3p'",
+          "ldd ./main_sub"
+        ],
+        "width": 1128,
+        "height": 509,
+        "usedRows": 19,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\16_printf_dynamic.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_18.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\16_printf_dynamic.png",
+        "source_sha256": "b8aac7b30fa36fb66325414a9b9f214c29750df6536dd2bf8b7dfd1fb58d7e68",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\16_printf_dynamic.ansi.txt",
+        "ansi_sha256": "44051ea0fb7927b9d927b4dd1d9fd6a8ef1ddced85f2915c91bc3442fe834eb2",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1098
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\16_printf_dynamic.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\16_printf_dynamic.png"
+      },
+      {
+        "name": "17_printf_now",
+        "commands": [
+          "gdb -q -batch -x binding.gdb ./main_sub"
+        ],
+        "width": 1128,
+        "height": 713,
+        "usedRows": 27,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\17_printf_now.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_19.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\17_printf_now.png",
+        "source_sha256": "369c0e2bd6e167dd7f3b2649939e2a64906cc86174b29e1c6d02bab97d90cc17",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\17_printf_now.ansi.txt",
+        "ansi_sha256": "de858d61234abbd4e12dca208ffd4f4885a326b72ae9f23bf80d4f47a501041e",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\17_printf_now.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\17_printf_now.png"
+      },
+      {
+        "name": "18_printf_lazy",
+        "commands": [
+          "gdb -q -batch -x binding.gdb ./main_lazy"
+        ],
+        "width": 1128,
+        "height": 713,
+        "usedRows": 27,
+        "cols": 100,
+        "file": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\18_printf_lazy.png",
+        "lab": 5,
+        "member": "word/media/lab5_runtime_20.png",
+        "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\18_printf_lazy.png",
+        "source_sha256": "9c8993c3493d11750194cd02f32582744db920db4dede28af2b3254c7e59fea1",
+        "ansi": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验5\\report_evidence\\screenshots\\18_printf_lazy.ansi.txt",
+        "ansi_sha256": "86a3a96c8dcb5dd5a9d456e0d53df275eb0f4c8d569315d75c4166bc28139e4d",
+        "initial_prompt": "hwx@LAPTOP-OKVRH2BT:report_evidence$ ",
+        "pixels": [
+          2260,
+          1506
+        ],
+        "white_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\18_printf_lazy.white.png",
+        "dark_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\terminal_dark_20261126\\screenshots\\lab5\\18_printf_lazy.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "part": "[Content_Types].xml",
+    "sha256": "dc0ba88f406d2a619fbd880f53c46c31052b92c72d63773e96a6fc490ac162b5",
+    "bytes": 1761
+  },
+  {
+    "part": "_rels/.rels",
+    "sha256": "e19238d7a71fa7a2490776252686f70e2de6238c87cd509b5e3a3cc07c2ea4df",
+    "bytes": 590
+  },
+  {
+    "part": "word/document.xml",
+    "sha256": "53d053e029540349057c81863a36361729890a80f62ca093eccf18c8492b3584",
+    "bytes": 138183
+  },
+  {
+    "part": "word/_rels/document.xml.rels",
+    "sha256": "c0c42e1c2c5100dc9fc4d9da7ab36b31f3031d1f492aed001abf2336d046b522",
+    "bytes": 1347
+  },
+  {
+    "part": "word/footnotes.xml",
+    "sha256": "df493c93b49143af40a483bf7110d30cf78e262ed2fbd4475295db9188bd4c04",
+    "bytes": 3284
+  },
+  {
+    "part": "word/endnotes.xml",
+    "sha256": "9c6c8538b9aa00b9fe235764c9b3c3c762f2dfffb89b65f1f92a2d0919ffe426",
+    "bytes": 3278
+  },
+  {
+    "part": "word/media/image1.jpeg",
+    "sha256": "2d2002d7290811eef2243f52cc1980afa1b4ab83f58698deb96a220cef454080",
+    "bytes": 26343
+  },
+  {
+    "part": "word/theme/theme1.xml",
+    "sha256": "7017cbe8b7512b56e04e6b3e3579aa862a35b6f9f31e0bf48328f6e5c074ebbd",
+    "bytes": 8398
+  },
+  {
+    "part": "word/settings.xml",
+    "sha256": "ee651e01b9a6fa896317fae60e985e7cadb36fdd571f62f7e0bee67fe09ce16a",
+    "bytes": 4552
+  },
+  {
+    "part": "word/numbering.xml",
+    "sha256": "5c48e8581277910299c1b9bf51747dc5a729b896ced428feb4c04122a4201090",
+    "bytes": 56064
+  },
+  {
+    "part": "word/styles.xml",
+    "sha256": "76853445e0f123c957338d7713fbb6cf855e55b9b7cb479eb25cdbd6bd00eeac",
+    "bytes": 43280
+  },
+  {
+    "part": "word/webSettings.xml",
+    "sha256": "f2f6fe7679634963bf49bae65f941f41934de42ceeb3a806afac4bab92274853",
+    "bytes": 1069
+  },
+  {
+    "part": "word/fontTable.xml",
+    "sha256": "4a2123eae02114e8aaa52ffa864b193658c07185265738a7d2b09e515a6d3052",
+    "bytes": 3509
+  },
+  {
+    "part": "docProps/core.xml",
+    "sha256": "95469f8c8f822851f9e8ea3116e6712738e50ca85b0e96f3959e3af1ee6bcac4",
+    "bytes": 748
+  },
+  {
+    "part": "docProps/app.xml",
+    "sha256": "cadd27a4d1e0fdb6b80e883f4ec68663a883df9e9ee56eed0cbf7a440ef1fd1f",
+    "bytes": 720
+  }
+]

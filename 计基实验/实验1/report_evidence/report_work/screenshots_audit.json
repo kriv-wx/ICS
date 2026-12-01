@@ -1,0 +1,62 @@
+{
+  "source": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\report_work\\report_before_screenshots.docx",
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\实验1_数据表示和等效运算_实验报告书_截图版.docx",
+  "changed_existing_parts": [
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "[Content_Types].xml"
+  ],
+  "preserved_source_appendix": true,
+  "preserved_requirements_and_cover": true,
+  "added_images": [
+    {
+      "number": 1,
+      "caption": "任务1 压缩前后长度及解压结果",
+      "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\01_task1_pack_restore.png",
+      "pixel_size": [
+        1996,
+        1710
+      ],
+      "width_cm": 16.5,
+      "height_cm": 14.135772222222222,
+      "sha256": "adfe749185de6b6e8452e8bb607be67304d6f21ab94e6558e335d019aa4b227c"
+    },
+    {
+      "number": 2,
+      "caption": "message前40字节与GDB内存观察对照",
+      "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\02_message_gdb.png",
+      "pixel_size": [
+        1996,
+        1556
+      ],
+      "width_cm": 16.5,
+      "height_cm": 12.862725,
+      "sha256": "aa39e5e44b762f1ed090c949453eddc40113908ad70c824dcb9ab9d84d201e88"
+    },
+    {
+      "number": 3,
+      "caption": "score为28时的浮点编码和小端字节",
+      "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\03_float_encoding.png",
+      "pixel_size": [
+        1996,
+        792
+      ],
+      "width_cm": 16.5,
+      "height_cm": 6.547094444444444,
+      "sha256": "c3c95b2f91fc04012b40b58a6a6c241dec13c5c7f2b1b47ea60152c296ff1f12"
+    },
+    {
+      "number": 4,
+      "caption": "任务2 全部12个等效运算自动对照通过",
+      "source_png": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\report_evidence\\screenshots\\04_task2_tests.png",
+      "pixel_size": [
+        1996,
+        1098
+      ],
+      "width_cm": 16.5,
+      "height_cm": 9.076652777777777,
+      "sha256": "64eb2169f161e9385718ddcc3e13eef902cc7ee1bf71e74129c7d4b29b20328d"
+    }
+  ],
+  "output_sha256": "287122cd7c0f8eceb89e14b10a0ce2de1ec30eff1094ea1b10a9593606e448b4"
+}

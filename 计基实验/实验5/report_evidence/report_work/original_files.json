@@ -1,0 +1,70 @@
+{
+  "build_report.py": {
+    "bytes": 19927,
+    "sha256": "d0e3194728f6289e63a2bcee239dc1c9faf5bff5aa2c458514dff7e2df71ce76"
+  },
+  "main.c": {
+    "bytes": 1884,
+    "sha256": "f78be82949402a077fad11d8b76abf1aa3f0fc1681b885f70a952f165a325cf1"
+  },
+  "main.i": {
+    "bytes": 34814,
+    "sha256": "fd138e2b4f4ed2dfb938b2953bbbb509cf79fe3b07853c70cf99dc1509a377eb"
+  },
+  "main.o": {
+    "bytes": 8080,
+    "sha256": "4cbd5ac1d67d65798412f9d0365d13813e9025d252a37e92faec4b0d39a09dd7"
+  },
+  "main.s": {
+    "bytes": 7647,
+    "sha256": "58f5ee390837e41ce9ebd80b4530391868997cb81aa965a856afc0eef85d2e88"
+  },
+  "main_lazy": {
+    "bytes": 20456,
+    "sha256": "6d4d81c3fce93b453ba100ba46302b0f14c64a0520969cfb2cf67676e5d5b07d"
+  },
+  "main_static": {
+    "bytes": 825312,
+    "sha256": "5c6038040a405932bdbd70b5fed03ff25db71a07d73c2a0d4061a0e9b3dc7dba"
+  },
+  "main_sub": {
+    "bytes": 20344,
+    "sha256": "c91244a1dfd17cd0031a1bb13d6fbf33f2a369b195d1c98b5e9590826b9c3295"
+  },
+  "run_experiment.sh": {
+    "bytes": 2250,
+    "sha256": "4eac264150ae3917ee63fa4256de10d652c9c49897bd1da139d4b5c47f3f7edc"
+  },
+  "sub.c": {
+    "bytes": 1865,
+    "sha256": "76b6b1a071876a7723cb71cbb173e40016c64d18c013bc0ca3dc8bff1c3b940f"
+  },
+  "sub.o": {
+    "bytes": 6248,
+    "sha256": "5da654c6e145fc279034c3269d9f64df8fb92e9852f03666a095f4b3bfad82d2"
+  },
+  "sub_main": {
+    "bytes": 20344,
+    "sha256": "c550928297c832b859798b17d4449e385aca6756c20f0d39533ed493447485b3"
+  },
+  "完成说明.md": {
+    "bytes": 1230,
+    "sha256": "ccb107ebddc995dbd9a737a85b6855be85c9f9cd7ebfe68f34b5cfcfe8649a67"
+  },
+  "实验5报告_U202514828_黄韦翔.docx": {
+    "bytes": 1885022,
+    "sha256": "7f2cdf7f36dbad4055bb1788419f8b1bf6fd81d7729e96c1f3053bca83102f61"
+  },
+  "实验5报告_U202514828_黄韦翔.md": {
+    "bytes": 15548,
+    "sha256": "7547de4fd6cc5484563e3d19aceeb78c330f0e9f5d94fab71678dd40e5e578f8"
+  },
+  "链接实验_操作指导.pptx": {
+    "bytes": 856248,
+    "sha256": "6664a158b7660f8fab34c6195e47dfbd369c36aa4dd9bf51e318016bafa4e1a5"
+  },
+  "链接实验任务_实验报告_202604.docx": {
+    "bytes": 54159,
+    "sha256": "7771746dde41827cafc62e88c2317975bf36421799a6cb540ed1892d5a99e161"
+  }
+}

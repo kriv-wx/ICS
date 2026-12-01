@@ -1,0 +1,2 @@
+PASS: four executable outputs match; x/count/fadd/sum checks passed
+PASS: default, lazy and LD_BIND_NOW GDB observations saved

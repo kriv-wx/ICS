@@ -1,0 +1,14 @@
+Breakpoint 1 at 0x1db2
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+phase_5: input and 16-byte mapping array
+0x555555558650 <input_strings+400>:	"mfcdhg"
+0x555555558330 <array.0>:	109 'm'	97 'a'	100 'd'	117 'u'	105 'i'	101 'e'	114 'r'	115 's'
+0x555555558338 <array.0+8>:	110 'n'	102 'f'	111 'o'	116 't'	118 'v'	98 'b'	121 'y'	108 'l'
+target and actual transformed string
+0x5555555563f0:	"bruins"
+0x7fffffffe0b1:	"bruins"
+strings_not_equal return code
+$1 = 0
+[Inferior 1 (process 530) exited normally]

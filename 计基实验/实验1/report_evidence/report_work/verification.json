@@ -1,0 +1,116 @@
+{
+  "output": "C:\\Users\\hwx\\Desktop\\计算机基础\\计基实验\\实验1\\实验1_数据表示和等效运算_实验报告书.docx",
+  "pages": 19,
+  "source_line_counts": {
+    "任务1/definition.h": 19,
+    "任务1/pack.c": 52,
+    "任务1/restore.c": 36,
+    "任务1/main.c": 187,
+    "任务2/main.c": 242
+  },
+  "requirements_unchanged": true,
+  "complete_source_listings": true,
+  "all_source_font_songti_10_5_single": true,
+  "message_gdb_first40_matches": true,
+  "task2_comparisons": 2568,
+  "task2_failures": 0,
+  "template_sha256": "ddd85d2ca774ced47edd2abba23261182d35dd75c56adc2726ce591563095707",
+  "output_sha256": "0ce4c439dda610d3c211072a455c958b4fae6616fd9d64d1a72c24cf82f7b76b",
+  "page_summary": [
+    {
+      "page": 1,
+      "characters": 249,
+      "start": " \n \n \n \n课 程 实 验 报 告 \n \n \n \n \n课程名称： 计算机系统基础   \n实验名称：数据表示和等效运算 \n \n \n \n \n院    系 ：计算机科学与技术   \n       专业班"
+    },
+    {
+      "page": 2,
+      "characters": 1478,
+      "start": "计算机系统基础实验报告 \n \n - 1 - \n一、实验目的与要求 \n⑴ 熟练掌握程序开发的基本方法，包括程序的编译、链接和调试； \n(2) 熟悉数据的表示形式； \n(3) 熟悉地址的计算方法、地址的内"
+    },
+    {
+      "page": 3,
+      "characters": 1499,
+      "start": "计算机系统基础实验报告 \n \n - 2 - \n(1) int absVal(int x);      返回 x 的绝对值 \n仅使用 !、 ~、 &、 ^、 |、 +、 <<、 >>， 运算次数不超过 "
+    },
+    {
+      "page": 4,
+      "characters": 1495,
+      "start": "计算机系统基础实验报告 \n \n - 3 - \n三、实验记录及问题回答 \n（1）任务 1 的算法思想、运行结果、观察记录问题的解答等记录  \n1 实验环境与编译运行 \n实验于2026年11月14日在本机"
+    },
+    {
+      "page": 5,
+      "characters": 1417,
+      "start": "计算机系统基础实验报告 \n \n - 4 - \n项目 实测结果 \nsizeof(struct student) 216字节 \nsizeof(old_s) 1080字节 \npack_student_byt"
+    },
+    {
+      "page": 6,
+      "characters": 1174,
+      "start": "计算机系统基础实验报告 \n \n - 5 - \n6 结构数组与各数据类型的存放规律 \n成员 相对偏移 长度 第 0条的表示或作用 \nname 0 8 68 75 61 6E 67 77 78 00 \na"
+    },
+    {
+      "page": 7,
+      "characters": 1182,
+      "start": "计算机系统基础实验报告 \n \n - 6 - \n8  bitMask \nlo=~0u<<lowbit，hi=(~0u<<highbit)<<1，返回lo^hi，得到闭区间[lowbit,highbit]"
+    },
+    {
+      "page": 8,
+      "characters": 1208,
+      "start": "计算机系统基础实验报告 \n \n - 7 - \n函数 对照组数 结果 实际运算次数与上限 \nbitParity 20 通过 11 / 20 \n合计 2568 全部通过 不一致0组 \n编译命令为gcc -"
+    },
+    {
+      "page": 9,
+      "characters": 1079,
+      "start": "计算机系统基础实验报告 \n \n - 8 - \n五、源码 \n   实验任务 1、2  的源程序（单倍行距，5号宋体字）   \n任务 1 头文件 \n任务 1/definition.h \n#ifndef D"
+    },
+    {
+      "page": 10,
+      "characters": 1199,
+      "start": "计算机系统基础实验报告 \n \n - 9 - \n            *buf++ = s[i].remark[j]; \n        } \n        *buf++ = '\\0'; \n    "
+    },
+    {
+      "page": 11,
+      "characters": 1270,
+      "start": "计算机系统基础实验报告 \n \n - 10 - \n        for(j = 0; j < 4; j++){ \n            ((char*)&s[n].score)[j] = *buf+"
+    },
+    {
+      "page": 12,
+      "characters": 1810,
+      "start": "计算机系统基础实验报告 \n \n - 11 - \n    while(w < width){ putchar(' '); w++; } \n} \n \n/* 把 n 个字节写成 \"XX XX ... \" *"
+    },
+    {
+      "page": 13,
+      "characters": 2276,
+      "start": "计算机系统基础实验报告 \n \n - 12 - \n    /* 压缩 */ \n    len1 = pack_student_bytebybyte(old_s,     2, message); \n  "
+    },
+    {
+      "page": 14,
+      "characters": 2254,
+      "start": "计算机系统基础实验报告 \n \n - 13 - \n        unsigned char* p = (unsigned char*)&old_s[0].score; \n        printf("
+    },
+    {
+      "page": 15,
+      "characters": 1177,
+      "start": "计算机系统基础实验报告 \n \n - 14 - \n    return 0; \n} \n任务 2 等效运算与自动测试 \n任务 2/main.c \n/* 计算机系统基础 实验一 任务2：位运算等效实现 \n "
+    },
+    {
+      "page": 16,
+      "characters": 1420,
+      "start": "计算机系统基础实验报告 \n \n - 15 - \n    t = (t & m2) + ((t >> 2) & m2); \n    t = (t & m4) + ((t >> 4) & m4); \n  "
+    },
+    {
+      "page": 17,
+      "characters": 1237,
+      "start": "计算机系统基础实验报告 \n \n - 16 - \nint absVal_standard(int x) { return (x < 0) ? -x : x; } \n \nint negate_standa"
+    },
+    {
+      "page": 18,
+      "characters": 1796,
+      "start": "计算机系统基础实验报告 \n \n - 17 - \nstatic int g_fail = 0; \n \nstatic void ck(const char* fname, const char* args"
+    },
+    {
+      "page": 19,
+      "characters": 1683,
+      "start": "计算机系统基础实验报告 \n \n - 18 - \n        } \n    } \n    printf(\"  %-10s %-4s  对比 %d 组\\n\", \"bitMask\", (g_fail ="
+    }
+  ]
+}

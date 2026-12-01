@@ -1,0 +1,3 @@
+x86_64
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1

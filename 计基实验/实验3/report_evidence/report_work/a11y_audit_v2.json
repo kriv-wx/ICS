@@ -1,0 +1,30 @@
+{
+  "file": "实验3_机器级语言理解与二进制炸弹拆除_实验报告书.docx",
+  "counts": {
+    "high": 2,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "kind": "image_missing_alt",
+      "message": "Image missing alt text (descr/title empty)",
+      "context": {
+        "part": "word/document.xml",
+        "id": "2",
+        "name": "图片 1"
+      }
+    },
+    {
+      "severity": "high",
+      "kind": "image_missing_alt",
+      "message": "Image missing alt text (descr/title empty)",
+      "context": {
+        "part": "word/header1.xml",
+        "id": "1",
+        "name": "Line 3"
+      }
+    }
+  ]
+}
